@@ -1,0 +1,301 @@
+// ─── HA Softwares Data ──────────────────────────────────────────────────────
+
+export const softwareNav = [
+  { label: 'Home', href: '#home' },
+  { label: 'Services', href: '#services' },
+  { label: 'Portfolio', href: '#portfolio' },
+  { label: 'About', href: '#about' },
+  { label: 'Contact', href: '#contact' },
+];
+
+export const storeNav = [
+  { label: 'Home', href: '#store-hero' },
+  { label: 'Products', href: '#store-products' },
+  { label: 'Categories', href: '#store-categories' },
+  { label: 'Contact', href: '#store-contact' },
+];
+
+export const softwareServices = [
+  {
+    id: 1,
+    icon: 'Globe',
+    title: 'Web Development',
+    description: 'Modern, fast, and scalable web applications built with cutting-edge technologies.',
+    technologies: ['React', 'Next.js', 'Node.js', 'TypeScript'],
+    color: 'sky',
+  },
+  {
+    id: 2,
+    icon: 'Smartphone',
+    title: 'Mobile Development',
+    description: 'Cross-platform mobile apps delivering native-like performance on iOS and Android.',
+    technologies: ['React Native', 'Flutter', 'Expo'],
+    color: 'indigo',
+  },
+  {
+    id: 3,
+    icon: 'Code2',
+    title: 'Custom Software',
+    description: 'Tailor-made software solutions engineered to solve your unique business challenges.',
+    technologies: ['Python', 'Java', '.NET', 'Go'],
+    color: 'cyan',
+  },
+];
+
+export const softwareProjects = [
+  {
+    id: 1,
+    title: 'Yata App',
+    description: 'Modern task management and productivity distribution platform.',
+    image: '/projects/yata.png',
+    tags: ['React', 'JavaScript', 'Vercel'],
+    category: 'Web App',
+    url: 'https://yata-iota.vercel.app/',
+  },
+  {
+    id: 2,
+    title: 'Pizza Mazouni',
+    description: 'Full-featured online food ordering and POS restaurant management system.',
+    image: '/projects/pizza-mazouni.png',
+    tags: ['React', 'POS System', 'TailwindCSS'],
+    category: 'E-Commerce',
+    url: 'https://github.com/hakimabderrahim18/Pizza-Mazouni',
+  },
+  {
+    id: 3,
+    title: 'Threads Clone',
+    description: 'Social networking app inspired by Threads with real-time posts, comments, and interactions.',
+    image: 'https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=600&q=80',
+    tags: ['React', 'Node.js', 'TailwindCSS'],
+    category: 'Social Media',
+    url: 'https://github.com/hakimabderrahim18/threads-clone',
+  },
+  {
+    id: 4,
+    title: 'Nounou Telecom',
+    description: 'Scalable e-commerce store platform built for Nounou Telecom (nounoutelecom.com).',
+    image: '/projects/nounou-telecom.png',
+    tags: ['React', 'E-Commerce', 'Nounou Telecom'],
+    category: 'E-Commerce',
+    url: 'https://nounoutelecom.com',
+  },
+  {
+    id: 5,
+    title: 'SuperVision Hamoud',
+    description: 'Enterprise supervision and HAMOUD ERP monitoring system with real-time operational metrics.',
+    image: '/projects/supervision-hamoud.png',
+    tags: ['JavaScript', 'Dashboard', 'Vercel', 'ERP'],
+    category: 'Enterprise',
+    url: 'https://super-vision-hamoud.vercel.app/',
+  },
+];
+
+export const softwareTestimonials = [
+  {
+    id: 1,
+    name: 'nounou telecom',
+    role: 'CEO at Nounou Telecom',
+    avatar: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=100&q=80',
+    text: 'HA Softwares made our business bigger by building our own custom software. Outstanding performance and dedication!',
+    rating: 5,
+  },
+];
+
+export const softwareStats = [
+  { value: '150+', label: 'Projects Delivered' },
+  { value: '98%', label: 'Client Satisfaction' },
+  { value: '50+', label: 'Tech Experts' },
+  { value: '8+', label: 'Years Experience' },
+];
+
+export const softwareTechStack = [
+  { category: 'Frontend', techs: ['React', 'Next.js', 'Vue', 'TypeScript', 'TailwindCSS'] },
+  { category: 'Backend', techs: ['Node.js', 'Python', 'Go', 'Java', '.NET'] },
+  { category: 'Mobile', techs: ['React Native', 'Flutter', 'Swift', 'Kotlin'] },
+  { category: 'Database', techs: ['PostgreSQL', 'MongoDB', 'Redis', 'MySQL'] },
+  { category: 'Cloud', techs: ['AWS', 'GCP', 'Azure', 'Docker', 'K8s'] },
+];
+
+export const softwareProcess = [
+  { step: '01', title: 'Discovery', desc: 'We deep-dive into your business needs, goals, and technical requirements.' },
+  { step: '02', title: 'Design', desc: 'Creating wireframes, prototypes and a detailed technical architecture.' },
+  { step: '03', title: 'Development', desc: 'Agile sprints with continuous integration and regular client updates.' },
+  { step: '04', title: 'Testing', desc: 'Rigorous QA, performance testing and security audits.' },
+  { step: '05', title: 'Launch', desc: 'Smooth deployment with CI/CD pipelines and monitoring.' },
+  { step: '06', title: 'Support', desc: 'Ongoing maintenance, updates and dedicated technical support.' },
+];
+
+// ─── HA Académie Data ────────────────────────────────────────────────────────
+
+export const academyNav = [
+  { label: 'Home', href: '#home' },
+  { label: 'Courses', href: '#courses' },
+  { label: 'Curriculum', href: '#curriculum' },
+  { label: 'Career', href: '#career' },
+  { label: 'Enroll', href: '#enroll' },
+];
+
+export const academyCourses = [
+  {
+    id: 1,
+    title: 'Node.js Backend',
+    duration: '3 months',
+    level: 'Intermediate',
+    levelColor: 'yellow',
+    description: 'Build scalable REST APIs and microservices with Node.js, Express and modern backend patterns.',
+    technologies: ['Node.js', 'Express', 'PostgreSQL', 'Docker'],
+    image: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&q=80',
+    students: '980+',
+    rating: 4.9,
+  },
+  {
+    id: 2,
+    title: 'Algorithms & Data Structures',
+    duration: '2 months',
+    level: 'Advanced',
+    levelColor: 'red',
+    description: 'Master core CS concepts, algorithmic problem solving and ace technical interviews at top tech companies.',
+    technologies: ['JavaScript', 'Python', 'LeetCode', 'System Design'],
+    image: 'https://images.unsplash.com/photo-1509228468518-180dd4864904?w=600&q=80',
+    students: '750+',
+    rating: 4.8,
+  },
+];
+
+export const curriculumModules = [
+  { id: 1, title: 'HTML & Web Fundamentals', duration: '2 weeks', topics: ['HTML5 Semantics', 'Forms & Validation', 'Accessibility', 'SEO Basics'] },
+  { id: 2, title: 'CSS & Modern Styling', duration: '2 weeks', topics: ['Flexbox', 'CSS Grid', 'Animations', 'Responsive Design'] },
+  { id: 3, title: 'JavaScript Mastery', duration: '4 weeks', topics: ['ES6+', 'Async/Await', 'DOM Manipulation', 'APIs'] },
+  { id: 4, title: 'React Development', duration: '4 weeks', topics: ['Components', 'Hooks', 'Context', 'React Router'] },
+  { id: 5, title: 'Node.js & Express', duration: '3 weeks', topics: ['REST APIs', 'Middleware', 'Authentication', 'File Uploads'] },
+  { id: 6, title: 'MongoDB & Databases', duration: '2 weeks', topics: ['NoSQL Concepts', 'Mongoose', 'Aggregation', 'Indexing'] },
+  { id: 7, title: 'Final Capstone Project', duration: '3 weeks', topics: ['Full-Stack App', 'Deployment', 'CI/CD', 'Portfolio'] },
+];
+
+export const academyTestimonials = [
+  {
+    id: 1,
+    name: 'Youssef Amrani',
+    role: 'Junior Developer @ StartupDz',
+    avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80',
+    text: 'HA Académie completely changed my career path. Within 6 months I went from zero coding knowledge to landing my first dev job. The mentorship is unreal!',
+    rating: 5,
+  },
+  {
+    id: 2,
+    name: 'Fatima Benali',
+    role: 'React Developer @ TechCorp',
+    avatar: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&q=80',
+    text: 'The curriculum is extremely well-structured and up-to-date with industry standards. I built 5 real projects and had a portfolio ready before graduation.',
+    rating: 5,
+  },
+  {
+    id: 3,
+    name: 'Khalil Mansouri',
+    role: 'Freelance Fullstack Dev',
+    avatar: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80',
+    text: 'The career support is what sets HA Académie apart. They helped me build my portfolio, prep for interviews and even connected me with my first client.',
+    rating: 5,
+  },
+];
+
+export const academyStats = [
+  { value: '5,000+', label: 'Students Trained' },
+  { value: '92%', label: 'Job Placement Rate' },
+  { value: '20+', label: 'Expert Instructors' },
+  { value: '15+', label: 'Courses Available' },
+];
+
+export const careerFeatures = [
+  { icon: 'Briefcase', title: 'Internship Program', desc: 'Get real work experience through our network of partner companies before graduation.' },
+  { icon: 'FolderGit2', title: 'Portfolio Building', desc: 'Build 5+ real projects you can showcase to future employers.' },
+  { icon: 'Target', title: 'Interview Prep', desc: 'Mock interviews, coding challenges and technical assessment training.' },
+  { icon: 'Users', title: 'Career Mentoring', desc: '1-on-1 sessions with senior developers and hiring managers.' },
+  { icon: 'Award', title: 'Certification', desc: 'Receive industry-recognized certificates upon course completion.' },
+  { icon: 'TrendingUp', title: 'Success Tracking', desc: 'Alumni network and continuous career support even after graduation.' },
+];
+
+export const instructors = [
+  { name: 'Hakim Ait Abderrahim', role: 'Lead Instructor – Fullstack', avatar: '/hakim.jpg', exp: '1 yr exp' },
+];
+
+export const faqs = [
+  { q: 'Do I need prior experience to enroll?', a: 'No! Our beginner courses start from absolute zero. We guide you step-by-step from the fundamentals.' },
+  { q: 'Are classes online or in-person?', a: 'We offer both live online sessions and recorded lectures so you can learn at your own pace.' },
+  { q: 'How long until I can get a job?', a: 'Most students land their first role within 3-6 months of completing the program with our career support.' },
+  { q: 'Is there a payment plan available?', a: 'Yes! We offer flexible installment plans and income share agreements for qualifying students.' },
+  { q: 'What support is available during the course?', a: 'You get access to daily Q&A sessions, a dedicated Discord community, and weekly 1-on-1 mentor calls.' },
+];
+
+export const storeProducts = [
+  {
+    id: 1,
+    title: 'Yata App Source Code',
+    category: 'Web App',
+    priceDzd: '10,000 DZD',
+    priceUsd: '$49',
+    badge: 'Popular',
+    rating: 4.9,
+    reviews: 24,
+    description: 'Modern task management and productivity SaaS application with dark mode, subtasks, and workspace analytics.',
+    image: '/projects/yata.png',
+    tags: ['React', 'JavaScript', 'Vercel', 'TailwindCSS'],
+    url: 'https://yata-iota.vercel.app/',
+  },
+  {
+    id: 2,
+    title: 'Pizza Mazouni POS System',
+    category: 'E-Commerce',
+    priceDzd: '18,000 DZD',
+    priceUsd: '$89',
+    badge: 'Turnkey',
+    rating: 5.0,
+    reviews: 18,
+    description: 'Street food gourmand POS system & online ordering platform featuring digital menu, KDS kitchen display, and live order processing.',
+    image: '/projects/pizza-mazouni.png',
+    tags: ['React', 'POS System', 'Node.js', 'Express'],
+    url: 'https://github.com/hakimabderrahim18/Pizza-Mazouni',
+  },
+  {
+    id: 3,
+    title: 'Threads Clone Script',
+    category: 'Social Media',
+    priceDzd: '14,000 DZD',
+    priceUsd: '$69',
+    badge: 'Trending',
+    rating: 4.8,
+    reviews: 31,
+    description: 'Real-time social media web app template with posts, replies, user profiles, liking system, and media uploads.',
+    image: 'https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=600&q=80',
+    tags: ['React', 'TailwindCSS', 'Framer Motion'],
+    url: 'https://github.com/hakimabderrahim18/threads-clone',
+  },
+  {
+    id: 4,
+    title: 'Nounou Telecom Storefront',
+    category: 'E-Commerce',
+    priceDzd: '16,000 DZD',
+    priceUsd: '$79',
+    badge: 'Featured',
+    rating: 4.9,
+    reviews: 15,
+    description: 'Scalable e-commerce store platform powered by Nounou Telecom (nounoutelecom.com).',
+    image: '/projects/nounou-telecom.png',
+    tags: ['React', 'Nounou Telecom', 'E-Commerce'],
+    url: 'https://nounoutelecom.com',
+  },
+  {
+    id: 5,
+    title: 'SuperVision Hamoud ERP Suite',
+    category: 'Enterprise',
+    priceDzd: '30,000 DZD',
+    priceUsd: '$149',
+    badge: 'Enterprise',
+    rating: 5.0,
+    reviews: 12,
+    description: 'HAMOUD ERP operational metrics monitoring dashboard with real-time analytics widgets, user roles, and audit tools.',
+    image: '/projects/supervision-hamoud.png',
+    tags: ['React', 'HAMOUD ERP', 'Enterprise', 'Dashboard'],
+    url: 'https://super-vision-hamoud.vercel.app/',
+  },
+];
