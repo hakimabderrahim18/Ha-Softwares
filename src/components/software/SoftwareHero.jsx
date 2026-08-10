@@ -74,27 +74,7 @@ export default function SoftwareHero() {
           </CTAButton>
         </motion.div>
 
-        {/* Floating stats */}
-        <motion.div
-          initial={{ opacity: 0, y: 40 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.7 }}
-          className="mt-20 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-3xl mx-auto"
-        >
-          {[
-            { value: '150+', label: h.stats[0] },
-            { value: '98%', label: h.stats[1] },
-            { value: '50+', label: h.stats[2] },
-            { value: '8 Yrs', label: h.stats[3] },
-          ].map((stat) => (
-            <div key={stat.label} className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-4">
-              <div className="text-2xl font-bold bg-gradient-to-r from-sky-400 to-indigo-500 bg-clip-text text-transparent">
-                {stat.value}
-              </div>
-              <div className="text-slate-400 text-xs mt-1">{stat.label}</div>
-            </div>
-          ))}
-        </motion.div>
+
 
         {/* Dashboard illustration */}
         <motion.div
