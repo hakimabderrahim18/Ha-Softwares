@@ -9,9 +9,15 @@ export default function StoreProducts({ products }) {
   const { theme, t } = useApp();
   const sp = t.store.products;
   const [selectedProduct, setSelectedProduct] = useState(null);
+  const [activeImage, setActiveImage] = useState(null);
+
+  const openProductModal = (product) => {
+    setSelectedProduct(product);
+    setActiveImage(product.image);
+  };
 
   const handleBuyClick = (product) => {
-    const message = `Hello HA Group! I would like to order the product: ${product.title} (${product.priceDzd} / ${product.priceUsd}). Link: ${product.url}`;
+    const message = `Hello HA Group! I would like to order the product: ${product.title} (${product.priceDzd} / ${product.priceUsd}). Link: ${product.url || 'N/A'}`;
     const whatsappUrl = `https://wa.me/213797060052?text=${encodeURIComponent(message)}`;
     window.open(whatsappUrl, '_blank');
   };
@@ -94,7 +100,7 @@ export default function StoreProducts({ products }) {
                     {/* Actions */}
                     <div className="flex items-center gap-2 pt-4 border-t border-white/10">
                       <button
-                        onClick={() => setSelectedProduct(p)}
+                        onClick={() => openProductModal(p)}
                         className="p-2.5 bg-white/5 hover:bg-white/10 border border-white/10 rounded-xl text-slate-300 hover:text-white transition-all cursor-pointer"
                         title={sp.viewDetails}
                       >
@@ -143,13 +149,32 @@ export default function StoreProducts({ products }) {
                   <X size={18} />
                 </button>
 
-                <div className="aspect-video rounded-2xl overflow-hidden mb-6">
+                <div className="aspect-video rounded-2xl overflow-hidden mb-3 border border-white/10">
                   <img
-                    src={selectedProduct.image}
+                    src={activeImage || selectedProduct.image}
                     alt={selectedProduct.title}
                     className="w-full h-full object-cover"
                   />
                 </div>
+
+                {/* Thumbnails Gallery */}
+                {selectedProduct.images && selectedProduct.images.length > 1 && (
+                  <div className="flex gap-2.5 mb-6 overflow-x-auto pb-1">
+                    {selectedProduct.images.map((img, idx) => (
+                      <button
+                        key={idx}
+                        onClick={() => setActiveImage(img)}
+                        className={`w-24 aspect-video rounded-xl overflow-hidden border-2 transition-all shrink-0 cursor-pointer ${
+                          (activeImage || selectedProduct.image) === img
+                            ? 'border-emerald-400 scale-105 shadow-md shadow-emerald-500/30'
+                            : 'border-white/10 opacity-60 hover:opacity-100'
+                        }`}
+                      >
+                        <img src={img} alt={`Preview ${idx + 1}`} className="w-full h-full object-cover" />
+                      </button>
+                    ))}
+                  </div>
+                )}
 
                 <div className="flex items-center justify-between gap-4 mb-3">
                   <span className="text-xs font-bold text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-3 py-1 rounded-full uppercase tracking-wider">

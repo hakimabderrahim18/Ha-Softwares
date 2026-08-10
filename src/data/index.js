@@ -347,4 +347,42 @@ Boost your food sales with a modern, high-converting digital & printed menu boar
     tags: ['Menu Design', 'Pizzeria', 'POS Display', 'Print Ready', 'HD Graphics'],
     url: null,
   },
+  {
+    id: 8,
+    title: 'Pack Restaurateur 3-en-1 (Pizzeria & Fast Food)',
+    category: 'Turnkey Pack',
+    priceDzd: '40,000 DZD',
+    priceUsd: '$199',
+    badge: 'Pack 3-en-1',
+    rating: 5.0,
+    reviews: 35,
+    description: 'Pack complet 3-en-1 : Site web professionnel, menu physique imprimable HD et logiciel de gestion caisse/stock.',
+    fullDescription: `🍽️ PACK RESTAURATEUR — LA SOLUTION 3 EN 1
+
+Digitalisez votre restaurant avec une solution complète, moderne et professionnelle.
+
+Avec le Pack Restaurateur de HA Softwares & Academy, vous bénéficiez de tous les outils essentiels pour améliorer votre présence en ligne, présenter vos produits et simplifier la gestion quotidienne de votre établissement.
+
+🌐 1. Site Web Professionnel
+Un site moderne aux couleurs de votre restaurant pour présenter votre établissement, vos spécialités, votre menu, vos prix, vos horaires, votre localisation et vos coordonnées. Responsive et accessible sur ordinateur, tablette et smartphone (Démo live : https://menu-pizza-iota.vercel.app/).
+
+📖 2. Menu Professionnel
+Un menu soigneusement conçu pour mettre en valeur vos plats, vos photos et vos prix, avec une présentation claire, attractive et haute résolution (prêt pour impression A3/A4 et affichage POS).
+
+💻 3. Logiciel de Gestion
+Une solution adaptée à votre activité pour gérer efficacement vos produits, stocks, découpes, ventes, commandes, factures, clients, fournisseurs, caisse tactile, employés et statistiques.
+
+🚀 UNE SEULE OFFRE. TOUT POUR VOTRE RESTAURANT.
+Présence en ligne • Menu professionnel • Gestion complète
+
+📞 Contactez HA Softwares & Academy pour découvrir notre Pack Restaurateur.`,
+    image: '/projects/pack-pizzeria-website.png',
+    images: [
+      '/projects/pack-pizzeria-website.png',
+      '/projects/pack-pizzeria-menu.jpg',
+      '/projects/pizza-mazouni.png',
+    ],
+    tags: ['Site Web', 'Menu Physique HD', 'Logiciel de Gestion', 'Pizzeria 3-en-1', 'Caisse & Stock'],
+    url: 'https://menu-pizza-iota.vercel.app/',
+  },
 ];
