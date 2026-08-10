@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { useApp } from '../../context/AppContext';
-import { softwareTechStack, softwareProcess, softwareStats } from '../../data/index';
-import { SectionTitle, AnimatedCard, GlassCard, StatCard } from '../shared/UI';
+import { softwareTechStack, softwareProcess } from '../../data/index';
+import { SectionTitle, AnimatedCard, GlassCard } from '../shared/UI';
 import { CheckCircle2, Target, Eye, Heart } from 'lucide-react';
 
 export default function SoftwareAbout() {
@@ -39,12 +39,7 @@ export default function SoftwareAbout() {
           </div>
         </div>
 
-        {/* Stats */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-          {softwareStats.map((stat, i) => (
-            <StatCard key={stat.label} value={stat.value} label={a.stats[i] || stat.label} delay={i * 0.1} theme={theme} />
-          ))}
-        </div>
+
 
         {/* Tech Stack */}
         <div>
