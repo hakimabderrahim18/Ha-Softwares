@@ -36,9 +36,8 @@ export const translations = {
         subtitle: 'A showcase of our best work — imported directly from our GitHub repositories.',
         viewProject: 'View Project',
         items: [
-          { title: 'Yata App', description: 'Modern task management and productivity distribution platform.', category: 'Web App' },
+          { title: 'Yata Landing Page', description: 'Modern corporate & distribution landing page platform (Starting from 25,000 DZD).', category: 'Landing Page' },
           { title: 'Pizza Mazouni', description: 'Full-featured online food ordering and restaurant management platform.', category: 'E-Commerce' },
-          { title: 'Threads Clone', description: 'Social networking app inspired by Threads with real-time posts, comments, and interactions.', category: 'Social Media' },
           { title: 'Nounou Telecom (nounoutelecom.com)', description: 'Scalable e-commerce store platform built for Nounou Telecom (nounoutelecom.com).', category: 'E-Commerce' },
           { title: 'SuperVision Hamoud', description: 'Enterprise supervision and HAMOUD ERP monitoring system with real-time operational metrics.', category: 'Enterprise' },
         ],
@@ -289,9 +288,8 @@ export const translations = {
         subtitle: 'عرض لأفضل أعمالنا المستوردة مباشرة من مستودعات GitHub الخاصة بنا.',
         viewProject: 'عرض المشروع',
         items: [
-          { title: 'تطبيق Yata', description: 'منصة حديثة لإدارة المهام والإنتاجية والتوزيع.', category: 'تطبيق ويب' },
+          { title: 'صفحة هبوط Yata (Landing Page)', description: 'منصة صفحة هبوط حديثة للشركات والتوزيع (ابتداءً من 25,000 دج).', category: 'صفحة هبوط' },
           { title: 'بيتزا مازوني (Pizza Mazouni)', description: 'منصة متكاملة لطلب الطعام عبر الإنترنت وإدارة المطاعم.', category: 'تجارة إلكترونية' },
-          { title: 'تطبيق Threads Clone', description: 'منصة تواصل اجتماعي مستوحاة من Threads مع تفاعلات ومنشورات لحظية.', category: 'تواصل اجتماعي' },
           { title: 'منصة Nounou Telecom (nounoutelecom.com)', description: 'منصة تجارة إلكترونية متكاملة تم تطويرها لصالح Nounou Telecom.', category: 'تجارة إلكترونية' },
           { title: 'سوبر فيجن حامود (SuperVision Hamoud ERP)', description: 'نظام مراقبة وإشراف وإدارة موارد HAMOUD ERP مع تتبع المؤشرات في الوقت الفعلي.', category: 'مؤسسات' },
         ],
