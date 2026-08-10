@@ -70,15 +70,6 @@ export const softwareProjects = [
     url: 'https://github.com/hakimabderrahim18/Pizza-Mazouni',
   },
   {
-    id: 4,
-    title: "Nounou Telecom – Fournisseur Pièces Détachées Téléphone Website",
-    description: "Plateforme e-commerce spécialisée pour fournisseur de pièces détachées et accessoires téléphones (nounoutelecom.com).",
-    image: '/projects/nounou-telecom.png',
-    tags: ['React', 'E-Commerce', 'Pièces Téléphone'],
-    category: 'E-Commerce',
-    url: 'https://nounoutelecom.com',
-  },
-  {
     id: 5,
     title: 'SuperVision Hamoud',
     description: 'Enterprise supervision and HAMOUD ERP monitoring system with real-time operational metrics.',
@@ -92,10 +83,18 @@ export const softwareProjects = [
 export const softwareTestimonials = [
   {
     id: 1,
-    name: 'nounou telecom',
-    role: 'CEO at Nounou Telecom',
+    name: 'Yata Distribution',
+    role: 'Operations Director',
     avatar: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=100&q=80',
-    text: 'HA Softwares made our business bigger by building our own custom software. Outstanding performance and dedication!',
+    text: 'HA Softwares transformed our distribution operations with an incredible landing platform. Highly professional team!',
+    rating: 5,
+  },
+  {
+    id: 2,
+    name: 'Hamoud Group',
+    role: 'General Manager',
+    avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=100&q=80',
+    text: 'The SuperVision ERP system delivered real-time analytics and boosted operational efficiency across all departments.',
     rating: 5,
   },
 ];
@@ -254,20 +253,6 @@ export const storeProducts = [
     image: '/projects/pizza-mazouni.png',
     tags: ['React', 'POS System', 'Node.js', 'Express'],
     url: 'https://github.com/hakimabderrahim18/Pizza-Mazouni',
-  },
-  {
-    id: 4,
-    title: "Nounou Telecom – Fournisseur Pièces Détachées Téléphone Website",
-    category: 'E-Commerce',
-    priceDzd: '35,000 DZD',
-    priceUsd: '$169',
-    badge: 'Featured',
-    rating: 4.9,
-    reviews: 15,
-    description: "Plateforme e-commerce spécialisée pour fournisseur de pièces détachées et accessoires téléphones (nounoutelecom.com).",
-    image: '/projects/nounou-telecom.png',
-    tags: ['React', 'Pièces Téléphone', 'E-Commerce'],
-    url: 'https://nounoutelecom.com',
   },
   {
     id: 5,

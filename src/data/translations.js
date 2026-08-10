@@ -39,7 +39,6 @@ export const translations = {
         items: [
           { title: 'Yata Landing Page', description: 'Modern corporate & distribution landing page platform (Starting from 25,000 DZD).', category: 'Landing Page' },
           { title: 'Pizza POS System', description: 'Full-featured online food ordering and restaurant management platform.', category: 'E-Commerce' },
-          { title: 'Nounou Telecom – Fournisseur Pièces Détachées Téléphone Website', description: 'Scalable e-commerce store platform built for phone spare parts supplier (nounoutelecom.com).', category: 'E-Commerce' },
           { title: 'SuperVision Hamoud', description: 'Enterprise supervision and HAMOUD ERP monitoring system with real-time operational metrics.', category: 'Enterprise' },
         ],
       },
@@ -81,7 +80,8 @@ export const translations = {
         title: 'What Our Clients Say',
         subtitle: 'Trusted by businesses who believe in quality.',
         items: [
-          { text: 'HA Softwares made our business bigger by building our own custom software. Outstanding performance and dedication!', role: 'CEO at Nounou Telecom' },
+          { text: 'HA Softwares transformed our distribution operations with an incredible landing platform. Highly professional team!', role: 'Operations Director at Yata Distribution' },
+          { text: 'The SuperVision ERP system delivered real-time analytics and boosted operational efficiency across all departments.', role: 'General Manager at Hamoud Group' },
         ],
       },
       contact: {
@@ -292,7 +292,6 @@ export const translations = {
         items: [
           { title: 'صفحة هبوط Yata (Landing Page)', description: 'منصة صفحة هبوط حديثة للشركات والتوزيع (ابتداءً من 25,000 دج).', category: 'صفحة هبوط' },
           { title: 'نظام إدارة وتوصيل بيتزا (Pizza POS System)', description: 'منصة متكاملة لطلب الطعام عبر الإنترنت وإدارة المطاعم.', category: 'تجارة إلكترونية' },
-          { title: 'موقع Nounou Telecom – قطع غيار الهواتف (nounoutelecom.com)', description: 'منصة تجارة إلكترونية متكاملة لمورد قطع غيار وإكسسوارات الهواتف.', category: 'تجارة إلكترونية' },
           { title: 'سوبر فيجن حامود (SuperVision Hamoud ERP)', description: 'نظام مراقبة وإشراف وإدارة موارد HAMOUD ERP مع تتبع المؤشرات في الوقت الفعلي.', category: 'مؤسسات' },
         ],
       },
@@ -332,7 +331,8 @@ export const translations = {
         title: 'ماذا يقول عملاؤنا',
         subtitle: 'موثوق من قِبل الشركات التي تؤمن بالجودة.',
         items: [
-          { text: 'ساعدتنا HA Softwares في توسيع نطاق أعمالنا وتطوير برنامجنا الخاص بنجاح ورقي كبير.', role: 'الرئيس التنفيذي لـ Nounou Telecom' },
+          { text: 'طورت HA Softwares منصة توزيع رقمية متكاملة رفعت من كفاءة أعمالنا وتفاعل عملائنا بشكل ملحوظ.', role: 'مدير العمليات في Yata Distribution' },
+          { text: 'نظام SuperVision ERP منحنا تحليلات وإشراف دقيق في الوقت الفعلي لكل المؤشرات التشغيلية.', role: 'المدير العام لشركة حامود' },
         ],
       },
       contact: {
