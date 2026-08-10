@@ -162,7 +162,9 @@ export default function StoreProducts({ products }) {
                 </div>
 
                 <h2 className="text-2xl font-bold text-white mb-3">{selectedProduct.title}</h2>
-                <p className="text-slate-300 text-sm leading-relaxed mb-6">{selectedProduct.description}</p>
+                <div className="text-slate-300 text-sm leading-relaxed mb-6 whitespace-pre-line bg-white/5 border border-white/10 p-4 rounded-2xl">
+                  {selectedProduct.fullDescription || selectedProduct.description}
+                </div>
 
                 <div className="mb-6">
                   <h4 className="text-white text-xs font-bold uppercase tracking-wider mb-2">Included Technologies</h4>

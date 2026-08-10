@@ -298,4 +298,42 @@ export const storeProducts = [
     tags: ['React', 'HAMOUD ERP', 'Enterprise', 'Dashboard'],
     url: 'https://super-vision-hamoud.vercel.app/',
   },
+  {
+    id: 6,
+    title: 'Boucherie ERP – Management Desktop',
+    category: 'Desktop ERP',
+    priceDzd: '28,000 DZD',
+    priceUsd: '$139',
+    badge: '100% Offline',
+    rating: 5.0,
+    reviews: 19,
+    description: 'Solution desktop tout-en-un 100% hors-ligne pour boucheries : découpes par poids/unité, caisse tactile, balance, DLC et factures.',
+    fullDescription: `Boucherie ERP – Logiciel de Gestion Desktop
+
+Gérez votre boucherie de A à Z, sans connexion internet.
+
+Boucherie ERP est une solution desktop tout-en-un conçue spécialement pour les boucheries et commerces de viande. Fini les carnets, les fichiers Excel éparpillés et les erreurs de caisse : centralisez votre stock, vos ventes, vos clients et votre personnel dans une interface simple et intuitive.
+
+✅ Fonctionnalités incluses
+• Gestion de stock intelligente — suivi des découpes par poids/unité, intégration lecteur code-barres/balance, alertes de stock bas et de péremption (DLC)
+• Caisse tactile & scan QR — encaissement rapide, adapté à un usage quotidien en magasin
+• Facturation automatique — création de factures et devis, export PDF, historique complet
+• Gestion clients & grands comptes — fiches clients, historique d'achats, suivi des professionnels (restaurants, revendeurs)
+• Employés & RH — plannings, pointage, suivi des congés
+• Tableau de bord en temps réel — valeur du stock, alertes, chiffre d'affaires
+
+💻 Pourquoi choisir Boucherie ERP ?
+• 100% hors-ligne : toutes vos données restent en local, aucune dépendance internet
+• Interface en français, pensée pour une équipe de terrain, pas pour des informaticiens
+• Léger et rapide : fonctionne sur un simple ordinateur, sans matériel coûteux
+• Adapté aux petites structures : idéal pour 1 à 3 employés
+
+🛠️ Spécifications techniques
+• Compatible Windows (application desktop)
+• Base de données locale sécurisée
+• Compatible imprimante ticket/A4 et lecteurs balance/code-barres`,
+    image: '/projects/boucherie-erp.png',
+    tags: ['Windows Desktop', '100% Hors-Ligne', 'Caisse Tactile', 'Poids & Balance', 'Gestion DLC'],
+    url: null,
+  },
 ];
