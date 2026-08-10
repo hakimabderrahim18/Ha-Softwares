@@ -38,8 +38,8 @@ export const translations = {
         viewProject: 'View Project',
         items: [
           { title: 'Yata Landing Page', description: 'Modern corporate & distribution landing page platform (Starting from 25,000 DZD).', category: 'Landing Page' },
-          { title: 'Pizza Mazouni', description: 'Full-featured online food ordering and restaurant management platform.', category: 'E-Commerce' },
-          { title: 'Nounou Telecom (nounoutelecom.com)', description: 'Scalable e-commerce store platform built for Nounou Telecom (nounoutelecom.com).', category: 'E-Commerce' },
+          { title: 'Pizza POS System', description: 'Full-featured online food ordering and restaurant management platform.', category: 'E-Commerce' },
+          { title: 'Nounou Telecom – Fournisseur Pièces Détachées Téléphone Website', description: 'Scalable e-commerce store platform built for phone spare parts supplier (nounoutelecom.com).', category: 'E-Commerce' },
           { title: 'SuperVision Hamoud', description: 'Enterprise supervision and HAMOUD ERP monitoring system with real-time operational metrics.', category: 'Enterprise' },
         ],
       },
@@ -291,8 +291,8 @@ export const translations = {
         viewProject: 'عرض المشروع',
         items: [
           { title: 'صفحة هبوط Yata (Landing Page)', description: 'منصة صفحة هبوط حديثة للشركات والتوزيع (ابتداءً من 25,000 دج).', category: 'صفحة هبوط' },
-          { title: 'بيتزا مازوني (Pizza Mazouni)', description: 'منصة متكاملة لطلب الطعام عبر الإنترنت وإدارة المطاعم.', category: 'تجارة إلكترونية' },
-          { title: 'منصة Nounou Telecom (nounoutelecom.com)', description: 'منصة تجارة إلكترونية متكاملة تم تطويرها لصالح Nounou Telecom.', category: 'تجارة إلكترونية' },
+          { title: 'نظام إدارة وتوصيل بيتزا (Pizza POS System)', description: 'منصة متكاملة لطلب الطعام عبر الإنترنت وإدارة المطاعم.', category: 'تجارة إلكترونية' },
+          { title: 'موقع Nounou Telecom – قطع غيار الهواتف (nounoutelecom.com)', description: 'منصة تجارة إلكترونية متكاملة لمورد قطع غيار وإكسسوارات الهواتف.', category: 'تجارة إلكترونية' },
           { title: 'سوبر فيجن حامود (SuperVision Hamoud ERP)', description: 'نظام مراقبة وإشراف وإدارة موارد HAMOUD ERP مع تتبع المؤشرات في الوقت الفعلي.', category: 'مؤسسات' },
         ],
       },
