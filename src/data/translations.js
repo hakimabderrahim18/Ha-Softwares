@@ -39,6 +39,7 @@ export const translations = {
         items: [
           { title: 'Yata Landing Page', description: 'Modern corporate & distribution landing page platform (Starting from 25,000 DZD).', category: 'Landing Page' },
           { title: 'Pizza POS System', description: 'Full-featured online food ordering and restaurant management platform.', category: 'E-Commerce' },
+          { title: 'Phone Spare Parts Supplier E-Commerce', description: 'Scalable e-commerce store platform built for phone spare parts and accessories B2B/B2C supplier.', category: 'E-Commerce' },
           { title: 'SuperVision Hamoud', description: 'Enterprise supervision and HAMOUD ERP monitoring system with real-time operational metrics.', category: 'Enterprise' },
         ],
       },
@@ -292,6 +293,7 @@ export const translations = {
         items: [
           { title: 'صفحة هبوط Yata (Landing Page)', description: 'منصة صفحة هبوط حديثة للشركات والتوزيع (ابتداءً من 25,000 دج).', category: 'صفحة هبوط' },
           { title: 'نظام إدارة وتوصيل بيتزا (Pizza POS System)', description: 'منصة متكاملة لطلب الطعام عبر الإنترنت وإدارة المطاعم.', category: 'تجارة إلكترونية' },
+          { title: 'موقع توريد قطع غيار الهواتف الذكية', description: 'منصة تجارة إلكترونية متكاملة لمورد وبيع قطع غيار وإكسسوارات الهواتف.', category: 'تجارة إلكترونية' },
           { title: 'سوبر فيجن حامود (SuperVision Hamoud ERP)', description: 'نظام مراقبة وإشراف وإدارة موارد HAMOUD ERP مع تتبع المؤشرات في الوقت الفعلي.', category: 'مؤسسات' },
         ],
       },
