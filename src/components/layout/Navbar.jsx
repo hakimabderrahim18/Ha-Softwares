@@ -30,7 +30,7 @@ export default function Navbar() {
         initial={{ y: -80 }}
         animate={{ y: 0 }}
         transition={{ duration: 0.5, ease: 'easeOut' }}
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 max-w-full overflow-hidden ${
           scrolled
             ? 'bg-slate-900/90 backdrop-blur-xl border-b border-white/10 shadow-2xl shadow-black/20'
             : 'bg-transparent'
@@ -39,7 +39,7 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             {/* Logo */}
-            <motion.div whileHover={{ scale: 1.03 }} className="flex items-center gap-2 cursor-pointer">
+            <motion.div whileHover={{ scale: 1.03 }} className="flex items-center gap-2 cursor-pointer shrink-0">
               <div className={`w-8 h-8 rounded-lg bg-gradient-to-br ${theme.gradientFrom} ${theme.gradientTo} flex items-center justify-center`}>
                 <span className="text-white font-bold text-sm">HA</span>
               </div>
@@ -85,7 +85,7 @@ export default function Navbar() {
             </div>
 
             {/* Right Controls */}
-            <div className="flex items-center gap-3">
+            <div className="flex items-center gap-2 sm:gap-3 shrink-0">
               {/* Brand Toggle */}
               <div className="hidden sm:flex items-center bg-white/10 rounded-xl p-1 backdrop-blur-sm border border-white/10">
                 <button

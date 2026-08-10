@@ -40,6 +40,14 @@ export const softwareServices = [
     technologies: ['Python', 'Java', '.NET', 'Go'],
     color: 'cyan',
   },
+  {
+    id: 4,
+    icon: 'UtensilsCrossed',
+    title: 'Restaurant Menu Design',
+    description: 'Professional restaurant menu boards, digital POS displays, and printable price lists tailored for Pizzerias & Fast Food (Price: 2,500 DZD).',
+    technologies: ['Photoshop', 'Illustrator', 'POS Display', 'Print Ready'],
+    color: 'teal',
+  },
 ];
 
 export const softwareProjects = [
@@ -311,6 +319,32 @@ Boucherie ERP est une solution desktop tout-en-un conçue spécialement pour les
 • Compatible imprimante ticket/A4 et lecteurs balance/code-barres`,
     image: '/projects/boucherie-erp.png',
     tags: ['Windows Desktop', '100% Hors-Ligne', 'Caisse Tactile', 'Poids & Balance', 'Gestion DLC'],
+    url: null,
+  },
+  {
+    id: 7,
+    title: 'Custom Restaurant Menu Board Design',
+    category: 'Graphics & Design',
+    priceDzd: '2,500 DZD',
+    priceUsd: '$12',
+    badge: 'Design Service',
+    rating: 5.0,
+    reviews: 28,
+    description: 'Professional high-resolution restaurant menu board & digital display design for Pizzerias, Fast Food & Cafes.',
+    fullDescription: `Restaurant & Pizzeria Menu Board Design
+
+Boost your food sales with a modern, high-converting digital & printed menu board layout tailored for Pizzerias, Fast Food & Restaurants.
+
+✅ What is included:
+• Custom HD menu design tailored for TV displays, POS screens, and print (A3/A4/Flyers)
+• Organized food categories (Pizzas, Sandwiches, Tacos, Drinks, Desserts)
+• Clean pricing & ingredients breakdown per item
+• Print-ready PDF & source vector files included
+• Fast delivery & unlimited revisions
+
+💰 Price: 2,500 DZD`,
+    image: '/projects/menu-design.jpg',
+    tags: ['Menu Design', 'Pizzeria', 'POS Display', 'Print Ready', 'HD Graphics'],
     url: null,
   },
 ];

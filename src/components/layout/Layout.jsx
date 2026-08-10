@@ -17,7 +17,7 @@ export default function Layout({ children }) {
   const whatsappUrl = `https://wa.me/213797060052?text=${whatsappMessage}`;
 
   return (
-    <div className={`min-h-screen bg-slate-900 text-white ${isRTL ? 'text-right' : 'text-left'}`}>
+    <div className={`min-h-screen bg-slate-900 text-white overflow-x-hidden w-full max-w-full relative ${isRTL ? 'text-right' : 'text-left'}`}>
       <Navbar />
       <AnimatePresence mode="wait">
         <motion.main

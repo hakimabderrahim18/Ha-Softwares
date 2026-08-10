@@ -28,6 +28,7 @@ export const translations = {
           { title: 'Web Development', description: 'Modern, fast, and scalable web applications built with cutting-edge technologies.' },
           { title: 'Mobile Development', description: 'Cross-platform mobile apps delivering native-like performance on iOS and Android.' },
           { title: 'Custom Software', description: 'Tailor-made software solutions engineered to solve your unique business challenges.' },
+          { title: 'Restaurant Menu Design', description: 'High-resolution menu boards, digital POS displays, and price lists for Pizzerias & Restaurants (Price: 2,500 DZD).' },
         ],
       },
       portfolio: {
@@ -280,6 +281,7 @@ export const translations = {
           { title: 'تطوير الويب', description: 'تطبيقات ويب حديثة وسريعة وقابلة للتطوير مبنية بأحدث التقنيات.' },
           { title: 'تطوير تطبيقات الجوال', description: 'تطبيقات موبايل متعددة المنصات تقدم أداءً مشابهاً للتطبيقات الأصلية على iOS وAndroid.' },
           { title: 'برمجيات مخصصة', description: 'حلول برمجية مصممة خصيصاً لحل تحديات عملك الفريدة.' },
+          { title: 'تصميم قيعان وقوائم المطاعم (Menu Design)', description: 'تصميم احترافي عالي الدقة لقوائم الطعام وشاشات العرض للمطاعم والبيتزا (السعر: 2,500 دج).' },
         ],
       },
       portfolio: {
