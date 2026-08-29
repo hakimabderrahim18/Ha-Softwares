@@ -28,18 +28,18 @@ export default function SoftwareTestimonials() {
           <AnimatedCard key={current}>
             <GlassCard theme={theme} className="p-8 md:p-12 text-center">
               <Quote size={36} className="text-rose-500/40 mx-auto mb-6" />
-              <p className="text-slate-300 text-lg leading-relaxed mb-8 italic">
+              <p className="text-stone-700 font-medium text-lg leading-relaxed mb-8 italic">
                 "{items[current].text}"
               </p>
               <div className="flex flex-col items-center gap-3">
                 <img
                   src={softwareTestimonials[current].avatar}
                   alt={softwareTestimonials[current].name}
-                  className="w-14 h-14 rounded-full object-cover border-2 border-rose-500/50 shadow-md shadow-rose-900/30"
+                  className="w-14 h-14 rounded-full object-cover border-2 border-rose-700/50 shadow-md shadow-rose-950/20"
                 />
                 <div>
-                  <div className="text-white font-bold">{softwareTestimonials[current].name}</div>
-                  <div className="text-slate-400 text-sm">{items[current].role}</div>
+                  <div className="text-stone-900 font-extrabold">{softwareTestimonials[current].name}</div>
+                  <div className="text-stone-600 text-sm font-medium">{items[current].role}</div>
                 </div>
                 <StarsRating rating={softwareTestimonials[current].rating} />
               </div>

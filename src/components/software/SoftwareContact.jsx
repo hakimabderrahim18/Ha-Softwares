@@ -72,17 +72,17 @@ export default function SoftwareContact() {
             transition={{ duration: 0.6 }}
           >
             <GlassCard theme={theme} className="p-8">
-              <h3 className="text-white font-bold text-xl mb-6">{c.formTitle}</h3>
+              <h3 className="text-stone-900 font-extrabold text-xl mb-6">{c.formTitle}</h3>
               {submitted ? (
-                <div className="p-6 bg-emerald-500/10 border border-emerald-500/30 rounded-2xl text-center">
-                  <CheckCircle2 size={40} className="text-emerald-400 mx-auto mb-3" />
-                  <h4 className="text-white font-bold text-lg mb-1">Message Sent Successfully!</h4>
-                  <p className="text-slate-300 text-sm">
+                <div className="p-6 bg-rose-900/10 border border-rose-900/30 rounded-2xl text-center">
+                  <CheckCircle2 size={40} className="text-rose-800 mx-auto mb-3" />
+                  <h4 className="text-stone-900 font-extrabold text-lg mb-1">Message Sent Successfully!</h4>
+                  <p className="text-stone-700 text-sm">
                     Thank you for reaching out. Your inquiry has been forwarded directly to <strong>hakimaitabderrahim18@gmail.com</strong>.
                   </p>
                   <button
                     onClick={() => setSubmitted(false)}
-                    className="mt-4 text-xs font-semibold text-emerald-400 hover:text-emerald-300 underline cursor-pointer"
+                    className="mt-4 text-xs font-bold text-rose-800 hover:text-rose-950 underline cursor-pointer"
                   >
                     Send another message
                   </button>
@@ -90,7 +90,7 @@ export default function SoftwareContact() {
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-4">
                   <div>
-                    <label className="text-slate-400 text-sm mb-1.5 block">{c.nameLabel}</label>
+                    <label className="text-stone-700 font-semibold text-sm mb-1.5 block">{c.nameLabel}</label>
                     <input
                       type="text"
                       name="name"
@@ -98,11 +98,11 @@ export default function SoftwareContact() {
                       value={form.name}
                       onChange={handleChange}
                       placeholder={c.namePlaceholder}
-                      className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-sky-500/50 focus:bg-white/10 transition-all"
+                      className="w-full bg-white border border-stone-300 rounded-xl px-4 py-3 text-stone-900 placeholder-stone-400 focus:outline-none focus:border-rose-700 focus:ring-1 focus:ring-rose-700 shadow-sm transition-all"
                     />
                   </div>
                   <div>
-                    <label className="text-slate-400 text-sm mb-1.5 block">{c.emailLabel}</label>
+                    <label className="text-stone-700 font-semibold text-sm mb-1.5 block">{c.emailLabel}</label>
                     <input
                       type="email"
                       name="email"
@@ -110,11 +110,11 @@ export default function SoftwareContact() {
                       value={form.email}
                       onChange={handleChange}
                       placeholder={c.emailPlaceholder}
-                      className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-sky-500/50 focus:bg-white/10 transition-all"
+                      className="w-full bg-white border border-stone-300 rounded-xl px-4 py-3 text-stone-900 placeholder-stone-400 focus:outline-none focus:border-rose-700 focus:ring-1 focus:ring-rose-700 shadow-sm transition-all"
                     />
                   </div>
                   <div>
-                    <label className="text-slate-400 text-sm mb-1.5 block">{c.descLabel}</label>
+                    <label className="text-stone-700 font-semibold text-sm mb-1.5 block">{c.descLabel}</label>
                     <textarea
                       name="description"
                       required
@@ -122,7 +122,7 @@ export default function SoftwareContact() {
                       onChange={handleChange}
                       rows={5}
                       placeholder={c.descPlaceholder}
-                      className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-sky-500/50 focus:bg-white/10 transition-all resize-none"
+                      className="w-full bg-white border border-stone-300 rounded-xl px-4 py-3 text-stone-900 placeholder-stone-400 focus:outline-none focus:border-rose-700 focus:ring-1 focus:ring-rose-700 shadow-sm transition-all resize-none"
                     />
                   </div>
                   <CTAButton
@@ -160,15 +160,15 @@ export default function SoftwareContact() {
                   key={info.label}
                   href={href}
                   whileHover={{ scale: 1.02, x: 4 }}
-                  className={`flex items-center gap-4 p-5 bg-white/5 border ${theme.cardBorder} rounded-2xl transition-all block`}
+                  className={`flex items-center gap-4 p-5 bg-white/80 border ${theme.cardBorder} rounded-2xl shadow-md shadow-stone-950/5 transition-all block`}
                 >
-                  <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${theme.gradientFrom} ${theme.gradientTo} flex items-center justify-center shrink-0`}>
+                  <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${theme.gradientFrom} ${theme.gradientTo} flex items-center justify-center shrink-0 shadow-md shadow-rose-950/20`}>
                     <Icon size={20} className="text-white" />
                   </div>
                   <div>
-                    <div className="text-slate-400 text-xs mb-0.5">{info.label}</div>
-                    <div className="text-white font-semibold">{info.value}</div>
-                    <div className="text-slate-500 text-xs">{info.sub}</div>
+                    <div className="text-stone-500 text-xs mb-0.5">{info.label}</div>
+                    <div className="text-stone-900 font-extrabold">{info.value}</div>
+                    <div className="text-stone-600 text-xs">{info.sub}</div>
                   </div>
                 </motion.a>
               );
@@ -176,7 +176,7 @@ export default function SoftwareContact() {
 
             {/* Social Media Buttons */}
             <div className="pt-2">
-              <div className="text-slate-400 text-xs font-medium mb-3 uppercase tracking-wider">Connect on Social Media</div>
+              <div className="text-stone-600 text-xs font-bold mb-3 uppercase tracking-wider">Connect on Social Media</div>
               <div className="grid grid-cols-3 gap-3">
                 {socialLinks.map(({ name, icon: SocialIcon, href, color }) => (
                   <motion.a
@@ -186,7 +186,7 @@ export default function SoftwareContact() {
                     rel="noopener noreferrer"
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
-                    className={`flex items-center justify-center gap-2 p-3 bg-white/5 border border-white/10 rounded-xl text-white text-xs font-semibold transition-all ${color}`}
+                    className={`flex items-center justify-center gap-2 p-3 bg-white border border-stone-300 rounded-xl text-stone-800 text-xs font-bold shadow-sm transition-all ${color}`}
                   >
                     <SocialIcon size={16} />
                     <span>{name}</span>
@@ -196,12 +196,12 @@ export default function SoftwareContact() {
             </div>
 
             {/* Location Badge */}
-            <div className={`h-36 bg-white/5 border ${theme.cardBorder} rounded-2xl flex items-center justify-center mt-4 relative overflow-hidden`}>
-              <div className="absolute inset-0 bg-gradient-to-br from-sky-500/5 to-indigo-500/5" />
+            <div className={`h-36 bg-white/80 border ${theme.cardBorder} rounded-2xl flex items-center justify-center mt-4 relative overflow-hidden shadow-md shadow-stone-950/5`}>
+              <div className="absolute inset-0 bg-gradient-to-br from-rose-900/5 to-amber-700/5" />
               <div className="text-center relative z-10">
-                <MapPin size={32} className="text-sky-400 mx-auto mb-2 animate-bounce" />
-                <span className="text-white font-bold text-base block">{c.contactItems[2].value}</span>
-                <span className="text-slate-400 text-xs">{c.contactItems[2].sub}</span>
+                <MapPin size={32} className="text-rose-800 mx-auto mb-2 animate-bounce" />
+                <span className="text-stone-900 font-extrabold text-base block">{c.contactItems[2].value}</span>
+                <span className="text-stone-600 text-xs font-medium">{c.contactItems[2].sub}</span>
               </div>
             </div>
           </motion.div>

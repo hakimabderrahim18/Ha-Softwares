@@ -31,8 +31,8 @@ export default function SoftwareAbout() {
                   <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${theme.gradientFrom} ${theme.gradientTo} flex items-center justify-center mx-auto mb-4`}>
                     <Icon size={22} className="text-white" />
                   </div>
-                  <h3 className="text-white font-bold text-lg mb-3">{title}</h3>
-                  <p className="text-slate-400 text-sm leading-relaxed">{text}</p>
+                  <h3 className="text-stone-900 font-extrabold text-lg mb-3">{title}</h3>
+                  <p className="text-stone-600 text-sm leading-relaxed">{text}</p>
                 </GlassCard>
               </AnimatedCard>
             ))}
@@ -51,8 +51,8 @@ export default function SoftwareAbout() {
                   <h4 className={`text-sm font-bold mb-3 ${theme.gradientText}`}>{a.techCategories[i] || group.category}</h4>
                   <ul className="space-y-1.5">
                     {group.techs.map((tech) => (
-                      <li key={tech} className="flex items-center gap-2 text-slate-300 text-sm">
-                        <CheckCircle2 size={12} className="text-green-400 shrink-0" />
+                      <li key={tech} className="flex items-center gap-2 text-stone-700 font-medium text-sm">
+                        <CheckCircle2 size={12} className="text-rose-700 shrink-0" />
                         {tech}
                       </li>
                     ))}
@@ -75,8 +75,8 @@ export default function SoftwareAbout() {
                     <div className={`text-5xl font-black mb-3 ${theme.gradientText} opacity-30 group-hover:opacity-60 transition-opacity`}>
                       {step.step}
                     </div>
-                    <h3 className="text-white font-bold text-lg mb-2">{pTxt.title}</h3>
-                    <p className="text-slate-400 text-sm leading-relaxed">{pTxt.desc}</p>
+                    <h3 className="text-stone-900 font-extrabold text-lg mb-2">{pTxt.title}</h3>
+                    <p className="text-stone-600 text-sm leading-relaxed">{pTxt.desc}</p>
                   </GlassCard>
                 </AnimatedCard>
               );

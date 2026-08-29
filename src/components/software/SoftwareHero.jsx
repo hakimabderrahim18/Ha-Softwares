@@ -35,7 +35,7 @@ export default function SoftwareHero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.2 }}
-          className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white leading-tight mb-6"
+          className="text-5xl sm:text-6xl lg:text-7xl font-extrabold text-stone-900 leading-tight mb-6 tracking-tight"
         >
           We Build{' '}
           <span className={theme.gradientText}>
@@ -49,7 +49,7 @@ export default function SoftwareHero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.35 }}
-          className="text-xl text-slate-400 max-w-2xl mx-auto mb-10 leading-relaxed"
+          className="text-xl text-stone-600 max-w-2xl mx-auto mb-10 leading-relaxed font-normal"
         >
           Custom web, mobile and software solutions for modern businesses.
           We turn your ideas into powerful digital products.

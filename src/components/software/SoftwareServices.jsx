@@ -38,8 +38,8 @@ export default function SoftwareServices() {
                   <div className={`w-12 h-12 rounded-xl ${c.bg} border ${c.border} flex items-center justify-center mb-5 group-hover:scale-110 transition-transform`}>
                     <Icon size={22} className={c.text} />
                   </div>
-                  <h3 className="text-white font-bold text-lg mb-2">{txt.title}</h3>
-                  <p className="text-slate-400 text-sm leading-relaxed mb-4">{txt.description}</p>
+                  <h3 className="text-stone-900 font-extrabold text-lg mb-2">{txt.title}</h3>
+                  <p className="text-stone-600 text-sm leading-relaxed mb-4">{txt.description}</p>
                   <div className="flex flex-wrap gap-2 mt-auto">
                     {service.technologies.map((tech) => (
                       <span key={tech} className={`text-xs px-2.5 py-1 rounded-full ${theme.badge}`}>

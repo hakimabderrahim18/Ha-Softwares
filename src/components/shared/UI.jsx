@@ -14,11 +14,11 @@ export function SectionTitle({ label, title, subtitle, theme, center = true }) {
           {label}
         </span>
       )}
-      <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4">
+      <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-stone-900 tracking-tight mb-4">
         {title}
       </h2>
       {subtitle && (
-        <p className="text-slate-400 text-lg max-w-2xl mx-auto">{subtitle}</p>
+        <p className="text-stone-600 text-lg max-w-2xl mx-auto">{subtitle}</p>
       )}
     </motion.div>
   );
@@ -42,7 +42,7 @@ export function AnimatedCard({ children, delay = 0, className = '' }) {
 export function GlassCard({ children, className = '', theme }) {
   return (
     <div
-      className={`bg-white/5 backdrop-blur-sm border ${theme?.cardBorder || 'border-white/10'} rounded-2xl transition-all duration-300 ${theme?.cardHover || ''} ${className}`}
+      className={`bg-white/80 backdrop-blur-md border ${theme?.cardBorder || 'border-rose-900/15'} rounded-2xl shadow-xl shadow-stone-950/5 transition-all duration-300 ${theme?.cardHover || ''} ${className}`}
     >
       {children}
     </div>
