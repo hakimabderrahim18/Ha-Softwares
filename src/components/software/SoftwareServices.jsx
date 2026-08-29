@@ -5,12 +5,12 @@ import { softwareServices } from '../../data/index';
 import { SectionTitle, AnimatedCard, GlassCard } from '../shared/UI';
 
 const colorMap = {
-  sky:    { bg: 'bg-sky-500/20',    border: 'border-sky-500/30',    text: 'text-sky-400'    },
-  indigo: { bg: 'bg-indigo-500/20', border: 'border-indigo-500/30', text: 'text-indigo-400' },
-  cyan:   { bg: 'bg-cyan-500/20',   border: 'border-cyan-500/30',   text: 'text-cyan-400'   },
-  blue:   { bg: 'bg-blue-500/20',   border: 'border-blue-500/30',   text: 'text-blue-400'   },
-  violet: { bg: 'bg-violet-500/20', border: 'border-violet-500/30', text: 'text-violet-400' },
-  teal:   { bg: 'bg-teal-500/20',   border: 'border-teal-500/30',   text: 'text-teal-400'   },
+  sky:    { bg: 'bg-rose-500/20',    border: 'border-rose-500/30',    text: 'text-rose-400'    },
+  indigo: { bg: 'bg-red-500/20',     border: 'border-red-500/30',     text: 'text-red-400'     },
+  cyan:   { bg: 'bg-amber-500/20',   border: 'border-amber-500/30',   text: 'text-amber-400'   },
+  blue:   { bg: 'bg-rose-600/20',    border: 'border-rose-600/30',    text: 'text-rose-400'    },
+  violet: { bg: 'bg-red-600/20',     border: 'border-red-600/30',     text: 'text-red-400'     },
+  teal:   { bg: 'bg-amber-600/20',   border: 'border-amber-600/30',   text: 'text-amber-400'   },
 };
 
 export default function SoftwareServices() {

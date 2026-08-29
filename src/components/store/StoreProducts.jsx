@@ -119,7 +119,7 @@ export default function StoreProducts({ products }) {
                       )}
                       <button
                         onClick={() => handleBuyClick(p)}
-                        className="flex-1 flex items-center justify-center gap-1.5 py-2.5 px-3 bg-gradient-to-r from-emerald-500 to-teal-600 hover:shadow-lg hover:shadow-emerald-500/20 text-white rounded-xl text-xs font-bold transition-all cursor-pointer"
+                        className={`flex-1 flex items-center justify-center gap-1.5 py-2.5 px-3 ${theme.btnPrimary} text-white rounded-xl text-xs font-bold transition-all cursor-pointer`}
                       >
                         <ShoppingCart size={14} />
                         <span>{sp.buyNow}</span>
@@ -140,7 +140,7 @@ export default function StoreProducts({ products }) {
                 initial={{ opacity: 0, scale: 0.95, y: 20 }}
                 animate={{ opacity: 1, scale: 1, y: 0 }}
                 exit={{ opacity: 0, scale: 0.95, y: 20 }}
-                className="bg-slate-900 border border-emerald-500/30 rounded-3xl p-6 sm:p-8 max-w-2xl w-full shadow-2xl relative max-h-[90vh] overflow-y-auto"
+                className="bg-slate-900 border border-rose-600/30 rounded-3xl p-6 sm:p-8 max-w-2xl w-full shadow-2xl relative max-h-[90vh] overflow-y-auto"
               >
                 <button
                   onClick={() => setSelectedProduct(null)}
@@ -166,7 +166,7 @@ export default function StoreProducts({ products }) {
                         onClick={() => setActiveImage(img)}
                         className={`w-24 aspect-video rounded-xl overflow-hidden border-2 transition-all shrink-0 cursor-pointer ${
                           (activeImage || selectedProduct.image) === img
-                            ? 'border-emerald-400 scale-105 shadow-md shadow-emerald-500/30'
+                            ? 'border-rose-500 scale-105 shadow-md shadow-rose-900/30'
                             : 'border-white/10 opacity-60 hover:opacity-100'
                         }`}
                       >
@@ -177,12 +177,12 @@ export default function StoreProducts({ products }) {
                 )}
 
                 <div className="flex items-center justify-between gap-4 mb-3">
-                  <span className="text-xs font-bold text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-3 py-1 rounded-full uppercase tracking-wider">
+                  <span className={`text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider ${theme.badge}`}>
                     {selectedProduct.category}
                   </span>
                   <div className="text-right">
                     <span className="text-2xl font-black text-white">{selectedProduct.priceDzd}</span>
-                    <span className="text-emerald-400 text-sm font-bold ml-2">({selectedProduct.priceUsd})</span>
+                    <span className="text-amber-400 text-sm font-bold ml-2">({selectedProduct.priceUsd})</span>
                   </div>
                 </div>
 
@@ -195,7 +195,7 @@ export default function StoreProducts({ products }) {
                   <h4 className="text-white text-xs font-bold uppercase tracking-wider mb-2">Included Technologies</h4>
                   <div className="flex flex-wrap gap-2">
                     {selectedProduct.tags.map((tag) => (
-                      <span key={tag} className="bg-white/10 border border-white/10 text-emerald-300 text-xs px-3 py-1 rounded-xl font-medium">
+                      <span key={tag} className="bg-rose-950/60 border border-rose-600/30 text-rose-300 text-xs px-3 py-1 rounded-xl font-medium">
                         {tag}
                       </span>
                     ))}

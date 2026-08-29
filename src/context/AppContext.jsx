@@ -51,57 +51,57 @@ export function AppProvider({ children }) {
   const isAcademy = brand === BRANDS.ACADEMY;
 
   const theme = {
-    primary: isSoftware ? 'sky' : isStore ? 'emerald' : 'violet',
-    secondary: isSoftware ? 'indigo' : isStore ? 'teal' : 'pink',
+    primary: isSoftware ? 'rose' : isStore ? 'red' : 'amber',
+    secondary: isSoftware ? 'red' : isStore ? 'amber' : 'rose',
     gradientFrom: isSoftware
-      ? 'from-sky-500'
+      ? 'from-rose-700'
       : isStore
-      ? 'from-emerald-500'
-      : 'from-violet-500',
+      ? 'from-red-700'
+      : 'from-amber-600',
     gradientTo: isSoftware
-      ? 'to-indigo-600'
+      ? 'to-red-900'
       : isStore
-      ? 'to-teal-600'
-      : 'to-pink-600',
+      ? 'to-rose-900'
+      : 'to-rose-800',
     gradientText: isSoftware
-      ? 'bg-gradient-to-r from-sky-400 to-indigo-500 bg-clip-text text-transparent'
+      ? 'bg-gradient-to-r from-rose-400 via-red-500 to-amber-400 bg-clip-text text-transparent'
       : isStore
-      ? 'bg-gradient-to-r from-emerald-400 to-teal-400 bg-clip-text text-transparent'
-      : 'bg-gradient-to-r from-violet-400 to-pink-500 bg-clip-text text-transparent',
+      ? 'bg-gradient-to-r from-red-400 via-rose-500 to-amber-300 bg-clip-text text-transparent'
+      : 'bg-gradient-to-r from-amber-300 via-rose-400 to-red-500 bg-clip-text text-transparent',
     btnPrimary: isSoftware
-      ? 'bg-gradient-to-r from-sky-500 to-indigo-600 text-white hover:shadow-sky-500/25'
+      ? 'bg-gradient-to-r from-rose-700 via-red-800 to-rose-900 text-white hover:shadow-rose-900/50 border border-rose-500/30 shadow-lg shadow-rose-950/40'
       : isStore
-      ? 'bg-gradient-to-r from-emerald-500 to-teal-600 text-white hover:shadow-emerald-500/25'
-      : 'bg-gradient-to-r from-violet-500 to-pink-600 text-white hover:shadow-violet-500/25',
+      ? 'bg-gradient-to-r from-red-700 via-rose-800 to-amber-700 text-white hover:shadow-rose-900/50 border border-amber-500/30 shadow-lg shadow-red-950/40'
+      : 'bg-gradient-to-r from-amber-600 via-rose-700 to-red-800 text-white hover:shadow-amber-900/50 border border-amber-400/30 shadow-lg shadow-amber-950/40',
     btnOutline: isSoftware
-      ? 'border-2 border-sky-500 text-sky-400 hover:bg-sky-500 hover:text-white'
+      ? 'border-2 border-rose-600 text-rose-300 hover:bg-rose-700 hover:text-white'
       : isStore
-      ? 'border-2 border-emerald-500 text-emerald-400 hover:bg-emerald-500 hover:text-white'
-      : 'border-2 border-violet-500 text-violet-400 hover:bg-violet-500 hover:text-white',
-    accent: isSoftware ? 'sky-500' : isStore ? 'emerald-500' : 'violet-500',
-    blob1: isSoftware ? 'bg-sky-500/30' : isStore ? 'bg-emerald-500/30' : 'bg-violet-500/30',
-    blob2: isSoftware ? 'bg-indigo-500/30' : isStore ? 'bg-teal-500/30' : 'bg-pink-500/30',
-    blob3: isSoftware ? 'bg-cyan-500/20' : isStore ? 'bg-green-500/20' : 'bg-fuchsia-500/20',
+      ? 'border-2 border-rose-500 text-rose-300 hover:bg-rose-600 hover:text-white'
+      : 'border-2 border-amber-500 text-amber-300 hover:bg-amber-600 hover:text-white',
+    accent: isSoftware ? 'rose-600' : isStore ? 'red-600' : 'amber-500',
+    blob1: isSoftware ? 'bg-rose-900/40' : isStore ? 'bg-red-900/40' : 'bg-amber-900/35',
+    blob2: isSoftware ? 'bg-red-950/50' : isStore ? 'bg-amber-900/30' : 'bg-rose-950/45',
+    blob3: isSoftware ? 'bg-amber-800/25' : isStore ? 'bg-rose-950/40' : 'bg-red-950/40',
     badge: isSoftware
-      ? 'bg-sky-500/20 text-sky-300 border border-sky-500/30'
+      ? 'bg-rose-950/70 text-rose-300 border border-rose-600/40 shadow-sm'
       : isStore
-      ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30'
-      : 'bg-violet-500/20 text-violet-300 border border-violet-500/30',
+      ? 'bg-red-950/70 text-red-300 border border-red-500/40 shadow-sm'
+      : 'bg-amber-950/70 text-amber-300 border border-amber-500/40 shadow-sm',
     cardBorder: isSoftware
-      ? 'border-sky-500/20'
+      ? 'border-rose-900/40'
       : isStore
-      ? 'border-emerald-500/20'
-      : 'border-violet-500/20',
+      ? 'border-red-900/40'
+      : 'border-amber-900/40',
     cardHover: isSoftware
-      ? 'hover:border-sky-500/50'
+      ? 'hover:border-rose-500/50'
       : isStore
-      ? 'hover:border-emerald-500/50'
-      : 'hover:border-violet-500/50',
+      ? 'hover:border-red-500/50'
+      : 'hover:border-amber-500/50',
     glow: isSoftware
-      ? 'shadow-sky-500/20'
+      ? 'shadow-rose-900/30'
       : isStore
-      ? 'shadow-emerald-500/20'
-      : 'shadow-violet-500/20',
+      ? 'shadow-red-900/30'
+      : 'shadow-amber-900/30',
   };
 
   return (

@@ -24,7 +24,7 @@ export default function SoftwareHero() {
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-sky-500/10 border border-sky-500/30 text-sky-400 text-sm font-medium mb-8"
+          className={`inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium mb-8 ${theme.badge}`}
         >
           <Sparkles size={14} />
           Premium Software Development Agency
@@ -38,7 +38,7 @@ export default function SoftwareHero() {
           className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white leading-tight mb-6"
         >
           We Build{' '}
-          <span className="bg-gradient-to-r from-sky-400 via-cyan-400 to-indigo-500 bg-clip-text text-transparent">
+          <span className={theme.gradientText}>
             Smart Digital
           </span>
           <br />Solutions
@@ -74,8 +74,6 @@ export default function SoftwareHero() {
           </CTAButton>
         </motion.div>
 
-
-
         {/* Dashboard illustration */}
         <motion.div
           initial={{ opacity: 0, y: 60 }}
@@ -83,22 +81,22 @@ export default function SoftwareHero() {
           transition={{ duration: 0.9, delay: 0.9 }}
           className="mt-16 relative max-w-4xl mx-auto"
         >
-          <div className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-4 shadow-2xl shadow-sky-500/10">
+          <div className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-4 shadow-2xl shadow-rose-900/20">
             <div className="flex items-center gap-2 mb-3">
-              <div className="w-3 h-3 rounded-full bg-red-500/80" />
-              <div className="w-3 h-3 rounded-full bg-yellow-500/80" />
-              <div className="w-3 h-3 rounded-full bg-green-500/80" />
+              <div className="w-3 h-3 rounded-full bg-rose-500/80" />
+              <div className="w-3 h-3 rounded-full bg-amber-500/80" />
+              <div className="w-3 h-3 rounded-full bg-red-800/80" />
               <div className="ml-4 flex-1 bg-white/5 rounded-md h-5" />
             </div>
             <div className="grid grid-cols-3 gap-3">
               <div className="col-span-1 space-y-2">
                 {[...Array(6)].map((_, i) => (
-                  <div key={i} className={`h-8 rounded-lg ${i === 1 ? 'bg-sky-500/30' : 'bg-white/5'}`} />
+                  <div key={i} className={`h-8 rounded-lg ${i === 1 ? 'bg-rose-600/30' : 'bg-white/5'}`} />
                 ))}
               </div>
               <div className="col-span-2 space-y-2">
                 <div className="grid grid-cols-3 gap-2">
-                  {['bg-sky-500/20', 'bg-indigo-500/20', 'bg-cyan-500/20'].map((c, i) => (
+                  {['bg-rose-700/30', 'bg-red-800/30', 'bg-amber-600/25'].map((c, i) => (
                     <div key={i} className={`h-20 rounded-xl ${c} border border-white/5`} />
                   ))}
                 </div>
@@ -107,7 +105,7 @@ export default function SoftwareHero() {
                     {[40, 65, 45, 80, 55, 90, 70, 85, 60, 95].map((barH, i) => (
                       <div
                         key={i}
-                        className="flex-1 rounded-t bg-gradient-to-t from-sky-500 to-indigo-500 opacity-80"
+                        className="flex-1 rounded-t bg-gradient-to-t from-rose-700 via-red-600 to-amber-500 opacity-80"
                         style={{ height: `${barH}%` }}
                       />
                     ))}
@@ -117,7 +115,7 @@ export default function SoftwareHero() {
             </div>
           </div>
           {/* Glow */}
-          <div className="absolute -inset-4 bg-gradient-to-r from-sky-500/10 via-transparent to-indigo-500/10 rounded-3xl blur-2xl -z-10" />
+          <div className="absolute -inset-4 bg-gradient-to-r from-rose-900/20 via-transparent to-amber-700/20 rounded-3xl blur-2xl -z-10" />
         </motion.div>
       </div>
     </section>

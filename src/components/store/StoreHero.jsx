@@ -18,9 +18,9 @@ export default function StoreHero({ searchTerm, setSearchTerm, activeCategory, s
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
-          className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs font-semibold uppercase tracking-wider mb-6"
+          className={`inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider mb-6 ${theme.badge}`}
         >
-          <Sparkles size={14} className="text-emerald-400" />
+          <Sparkles size={14} className="text-amber-400" />
           <span>{st.badge}</span>
         </motion.div>
 
@@ -52,13 +52,13 @@ export default function StoreHero({ searchTerm, setSearchTerm, activeCategory, s
           className="relative max-w-2xl mx-auto mb-8"
         >
           <div className="relative flex items-center">
-            <Search className="absolute left-4 text-emerald-400" size={20} />
+            <Search className="absolute left-4 text-rose-400" size={20} />
             <input
               type="text"
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
               placeholder={st.searchPlaceholder}
-              className="w-full bg-slate-900/80 backdrop-blur-xl border-2 border-emerald-500/30 focus:border-emerald-500 rounded-2xl pl-12 pr-4 py-4 text-white placeholder-slate-400 shadow-xl shadow-emerald-500/10 focus:outline-none transition-all text-sm sm:text-base"
+              className="w-full bg-slate-900/80 backdrop-blur-xl border-2 border-rose-800/40 focus:border-rose-600 rounded-2xl pl-12 pr-4 py-4 text-white placeholder-slate-400 shadow-xl shadow-rose-950/20 focus:outline-none transition-all text-sm sm:text-base"
             />
             {searchTerm && (
               <button
@@ -82,7 +82,7 @@ export default function StoreHero({ searchTerm, setSearchTerm, activeCategory, s
             onClick={() => setActiveCategory('All')}
             className={`px-4 py-2 rounded-xl text-xs font-semibold transition-all cursor-pointer flex items-center gap-1.5 ${
               activeCategory === 'All'
-                ? 'bg-emerald-500 text-white shadow-lg shadow-emerald-500/25'
+                ? 'bg-gradient-to-r from-rose-700 to-red-800 text-white shadow-lg shadow-rose-900/40'
                 : 'bg-white/5 border border-white/10 text-slate-400 hover:text-white hover:bg-white/10'
             }`}
           >
@@ -95,7 +95,7 @@ export default function StoreHero({ searchTerm, setSearchTerm, activeCategory, s
               onClick={() => setActiveCategory(cat)}
               className={`px-4 py-2 rounded-xl text-xs font-semibold transition-all cursor-pointer flex items-center gap-1.5 ${
                 activeCategory === cat
-                  ? 'bg-emerald-500 text-white shadow-lg shadow-emerald-500/25'
+                  ? 'bg-gradient-to-r from-rose-700 to-red-800 text-white shadow-lg shadow-rose-900/40'
                   : 'bg-white/5 border border-white/10 text-slate-400 hover:text-white hover:bg-white/10'
               }`}
             >

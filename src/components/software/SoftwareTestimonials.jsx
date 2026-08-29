@@ -27,7 +27,7 @@ export default function SoftwareTestimonials() {
         <div className="relative">
           <AnimatedCard key={current}>
             <GlassCard theme={theme} className="p-8 md:p-12 text-center">
-              <Quote size={36} className="text-sky-500/40 mx-auto mb-6" />
+              <Quote size={36} className="text-rose-500/40 mx-auto mb-6" />
               <p className="text-slate-300 text-lg leading-relaxed mb-8 italic">
                 "{items[current].text}"
               </p>
@@ -35,7 +35,7 @@ export default function SoftwareTestimonials() {
                 <img
                   src={softwareTestimonials[current].avatar}
                   alt={softwareTestimonials[current].name}
-                  className="w-14 h-14 rounded-full object-cover border-2 border-sky-500/50"
+                  className="w-14 h-14 rounded-full object-cover border-2 border-rose-500/50 shadow-md shadow-rose-900/30"
                 />
                 <div>
                   <div className="text-white font-bold">{softwareTestimonials[current].name}</div>
@@ -56,7 +56,7 @@ export default function SoftwareTestimonials() {
               <div className="flex gap-2">
                 {items.map((_, i) => (
                   <button key={i} onClick={() => setCurrent(i)}
-                    className={`w-2 h-2 rounded-full transition-all cursor-pointer ${i === current ? 'bg-sky-400 w-6' : 'bg-white/20'}`} />
+                    className={`w-2 h-2 rounded-full transition-all cursor-pointer ${i === current ? 'bg-rose-500 w-6' : 'bg-white/20'}`} />
                 ))}
               </div>
               <motion.button whileHover={{ scale: 1.1 }} whileTap={{ scale: 0.9 }} onClick={next}
