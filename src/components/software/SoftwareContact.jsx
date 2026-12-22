@@ -23,7 +23,7 @@ export default function SoftwareContact() {
 
     try {
       let savedToBackend = false;
-      if (apiBase) {
+      try {
         const apiRes = await fetch(`${apiBase}/api/contacts`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
@@ -34,6 +34,8 @@ export default function SoftwareContact() {
           }),
         });
         savedToBackend = apiRes.ok;
+      } catch {
+        savedToBackend = false;
       }
 
       if (savedToBackend) {

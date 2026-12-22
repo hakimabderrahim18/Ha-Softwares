@@ -18,19 +18,17 @@ export default function StoreProducts({ products }) {
 
   const handleBuyClick = (product) => {
     const apiBase = import.meta.env.VITE_API_BASE_URL || '';
-    if (apiBase) {
-      fetch(`${apiBase}/api/orders`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          productId: product.id,
-          productTitle: product.title,
-          priceDzd: product.priceDzd,
-          priceUsd: product.priceUsd,
-          source: 'whatsapp',
-        }),
-      }).catch(() => {});
-    }
+    fetch(`${apiBase}/api/orders`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        productId: product.id,
+        productTitle: product.title,
+        priceDzd: product.priceDzd,
+        priceUsd: product.priceUsd,
+        source: 'whatsapp',
+      }),
+    }).catch(() => {});
     const message = `Hello HA Group! I would like to order the product: ${product.title} (${product.priceDzd} / ${product.priceUsd}). Link: ${product.url || 'N/A'}`;
     const whatsappUrl = `https://wa.me/213797060052?text=${encodeURIComponent(message)}`;
     window.open(whatsappUrl, '_blank');
