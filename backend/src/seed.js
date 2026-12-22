@@ -204,6 +204,22 @@ const DEFAULT_PRODUCTS = [
     ],
     tags: ['Site Web', 'Menu Physique HD', 'Logiciel de Gestion', 'Pizzeria 3-en-1', 'Caisse & Stock'],
     url: 'https://menu-pizza-iota.vercel.app/'
+  },
+  {
+    id: 9,
+    title: 'CommercePro – Logiciel de Gestion Commerciale',
+    category: 'Desktop ERP',
+    priceDzd: 'Essai 3 Jours',
+    priceUsd: 'Free Trial',
+    badge: 'Essai Gratuit',
+    rating: 5.0,
+    reviews: 42,
+    description: 'Logiciel desktop complet de gestion commerciale, caisse, stock, facturation et suivi des ventes pour commerces. Essai gratuit de 3 jours.',
+    image: '/projects/supervision-hamoud.png',
+    tags: ['Windows Desktop', 'Gestion Commerciale', 'Caisse & Stock', 'Facturation', 'Essai 3 Jours'],
+    url: null,
+    downloadUrl: 'https://github.com/hakimabderrahim18/CommercePro/releases/download/v1.0.34/CommercePro-Setup-1.0.34.exe',
+    downloadLabel: 'Télécharger CommercePro (Essai gratuit 3 jours)'
   }
 ];
 
@@ -224,6 +240,10 @@ export async function seedDatabase() {
     if (await Product.countDocuments() === 0) {
       await Product.insertMany(DEFAULT_PRODUCTS);
       console.log('Seeded default products');
+    } else {
+      for (const p of DEFAULT_PRODUCTS) {
+        await Product.updateOne({ id: p.id }, { $setOnInsert: p }, { upsert: true });
+      }
     }
   } catch (err) {
     console.error('Seed error:', err.message);

@@ -1,15 +1,31 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ShoppingCart, ExternalLink, Star, Eye, X, Check, ArrowRight, Code } from 'lucide-react';
+import { ShoppingCart, ExternalLink, Star, Eye, X, Check, ArrowRight, Code, Download } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
 import { SectionTitle, GlassCard, AnimatedCard, StarsRating } from '../shared/UI';
 import { WhatsAppIcon } from '../shared/SocialIcons';
+
+const COMMERCEPRO_FALLBACK_URL =
+  'https://github.com/hakimabderrahim18/CommercePro/releases/download/v1.0.34/CommercePro-Setup-1.0.34.exe';
 
 export default function StoreProducts({ products }) {
   const { theme, t } = useApp();
   const sp = t.store.products;
   const [selectedProduct, setSelectedProduct] = useState(null);
   const [activeImage, setActiveImage] = useState(null);
+  const [commerceProUrl, setCommerceProUrl] = useState(COMMERCEPRO_FALLBACK_URL);
+
+  useEffect(() => {
+    fetch('https://api.github.com/repos/hakimabderrahim18/CommercePro/releases/latest')
+      .then((res) => res.json())
+      .then((release) => {
+        const exe = (release.assets || []).find((a) => a.name.endsWith('.exe'));
+        if (exe && exe.browser_download_url) {
+          setCommerceProUrl(exe.browser_download_url);
+        }
+      })
+      .catch(() => {});
+  }, []);
 
   const openProductModal = (product) => {
     setSelectedProduct(product);
@@ -129,13 +145,25 @@ export default function StoreProducts({ products }) {
                           <span>{sp.liveDemo}</span>
                         </a>
                       )}
-                      <button
-                        onClick={() => handleBuyClick(p)}
-                        className={`flex-1 flex items-center justify-center gap-1.5 py-2.5 px-3 ${theme.btnPrimary} text-white rounded-xl text-xs font-bold transition-all cursor-pointer`}
-                      >
-                        <ShoppingCart size={14} />
-                        <span>{sp.buyNow}</span>
-                      </button>
+                      {p.downloadUrl ? (
+                        <a
+                          id={p.id === 9 ? 'commercepro-download-btn' : undefined}
+                          href={p.id === 9 ? commerceProUrl : p.downloadUrl}
+                          download
+                          className={`flex-1 flex items-center justify-center gap-1.5 py-2.5 px-3 ${theme.btnPrimary} text-white rounded-xl text-xs font-bold transition-all cursor-pointer text-center`}
+                        >
+                          <Download size={14} className="shrink-0" />
+                          <span className="truncate">{p.downloadLabel || 'Télécharger'}</span>
+                        </a>
+                      ) : (
+                        <button
+                          onClick={() => handleBuyClick(p)}
+                          className={`flex-1 flex items-center justify-center gap-1.5 py-2.5 px-3 ${theme.btnPrimary} text-white rounded-xl text-xs font-bold transition-all cursor-pointer`}
+                        >
+                          <ShoppingCart size={14} />
+                          <span>{sp.buyNow}</span>
+                        </button>
+                      )}
                     </div>
                   </div>
                 </GlassCard>
@@ -224,6 +252,17 @@ export default function StoreProducts({ products }) {
                     >
                       <ExternalLink size={16} />
                       <span>{sp.liveDemo}</span>
+                    </a>
+                  )}
+                  {selectedProduct.downloadUrl && (
+                    <a
+                      id={selectedProduct.id === 9 ? 'commercepro-download-btn-modal' : undefined}
+                      href={selectedProduct.id === 9 ? commerceProUrl : selectedProduct.downloadUrl}
+                      download
+                      className="flex-1 flex items-center justify-center gap-2 py-3 px-4 bg-gradient-to-r from-rose-700 to-amber-600 hover:shadow-lg hover:shadow-rose-500/25 text-white rounded-xl text-sm font-bold transition-all cursor-pointer text-center"
+                    >
+                      <Download size={16} className="shrink-0" />
+                      <span>{selectedProduct.downloadLabel || 'Télécharger'}</span>
                     </a>
                   )}
                   <button

@@ -47,6 +47,8 @@ const ProductSchema = new mongoose.Schema({
   images: { type: [String], default: [] },
   tags: { type: [String], default: [] },
   url: { type: String, default: null },
+  downloadUrl: { type: String, default: null },
+  downloadLabel: { type: String, default: null },
   active: { type: Boolean, default: true }
 }, { timestamps: true });
 

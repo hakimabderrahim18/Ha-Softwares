@@ -393,4 +393,32 @@ Présence en ligne • Menu professionnel • Gestion complète
     tags: ['Site Web', 'Menu Physique HD', 'Logiciel de Gestion', 'Pizzeria 3-en-1', 'Caisse & Stock'],
     url: 'https://menu-pizza-iota.vercel.app/',
   },
+  {
+    id: 9,
+    title: 'CommercePro – Logiciel de Gestion Commerciale',
+    category: 'Desktop ERP',
+    priceDzd: 'Essai 3 Jours',
+    priceUsd: 'Free Trial',
+    badge: 'Essai Gratuit',
+    rating: 5.0,
+    reviews: 42,
+    description: 'Logiciel desktop complet de gestion commerciale, caisse, stock, facturation et suivi des ventes pour commerces. Essai gratuit de 3 jours.',
+    fullDescription: `CommercePro – Logiciel de Gestion Commerciale (Windows)
+
+Gérez votre commerce efficacement avec une solution desktop rapide, moderne et intuitive.
+
+✅ Fonctionnalités incluses :
+• Gestion de stock, produits et alertes de rupture
+• Caisse rapide & encaissement quotidien
+• Facturation, bons de livraison et historique des ventes
+• Suivi des clients, fournisseurs et crédits
+• Tableau de bord & statistiques en temps réel
+
+🎁 Essai gratuit de 3 jours inclus — Téléchargez l'installateur Windows (.exe) directement ci-dessous.`,
+    image: '/projects/supervision-hamoud.png',
+    tags: ['Windows Desktop', 'Gestion Commerciale', 'Caisse & Stock', 'Facturation', 'Essai 3 Jours'],
+    url: null,
+    downloadUrl: 'https://github.com/hakimabderrahim18/CommercePro/releases/download/v1.0.34/CommercePro-Setup-1.0.34.exe',
+    downloadLabel: 'Télécharger CommercePro (Essai gratuit 3 jours)',
+  },
 ];
