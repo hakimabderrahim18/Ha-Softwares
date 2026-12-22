@@ -19,26 +19,47 @@ export default function SoftwareContact() {
     if (!form.name || !form.email || !form.description) return;
     setSubmitting(true);
 
-    try {
-      const res = await fetch('https://formsubmit.co/ajax/hakimaitabderrahim18@gmail.com', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'Accept': 'application/json',
-        },
-        body: JSON.stringify({
-          _subject: `New Software Project Request from ${form.name}`,
-          Name: form.name,
-          Email: form.email,
-          Description: form.description,
-        }),
-      });
+    const apiBase = import.meta.env.VITE_API_BASE_URL || '';
 
-      if (res.ok) {
+    try {
+      let savedToBackend = false;
+      if (apiBase) {
+        const apiRes = await fetch(`${apiBase}/api/contacts`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            name: form.name,
+            email: form.email,
+            description: form.description,
+          }),
+        });
+        savedToBackend = apiRes.ok;
+      }
+
+      if (savedToBackend) {
         setSubmitted(true);
         setForm({ name: '', email: '', description: '' });
       } else {
-        window.location.href = `mailto:hakimaitabderrahim18@gmail.com?subject=New Project Request from ${encodeURIComponent(form.name)}&body=${encodeURIComponent(form.description)}`;
+        const res = await fetch('https://formsubmit.co/ajax/hakimaitabderrahim18@gmail.com', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json',
+          },
+          body: JSON.stringify({
+            _subject: `New Software Project Request from ${form.name}`,
+            Name: form.name,
+            Email: form.email,
+            Description: form.description,
+          }),
+        });
+
+        if (res.ok) {
+          setSubmitted(true);
+          setForm({ name: '', email: '', description: '' });
+        } else {
+          window.location.href = `mailto:hakimaitabderrahim18@gmail.com?subject=New Project Request from ${encodeURIComponent(form.name)}&body=${encodeURIComponent(form.description)}`;
+        }
       }
     } catch {
       window.location.href = `mailto:hakimaitabderrahim18@gmail.com?subject=New Project Request from ${encodeURIComponent(form.name)}&body=${encodeURIComponent(form.description)}`;

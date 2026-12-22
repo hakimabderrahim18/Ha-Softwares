@@ -20,27 +20,49 @@ export default function AcademyEnroll() {
     if (!form.name || !form.email) return;
     setSubmitting(true);
 
-    try {
-      const res = await fetch('https://formsubmit.co/ajax/hakimaitabderrahim18@gmail.com', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'Accept': 'application/json',
-        },
-        body: JSON.stringify({
-          _subject: `New Course Enrollment Request from ${form.name}`,
-          Name: form.name,
-          Email: form.email,
-          Course: form.course || 'Not specified',
-          Message: form.message || 'No additional message',
-        }),
-      });
+    const apiBase = import.meta.env.VITE_API_BASE_URL || '';
 
-      if (res.ok) {
+    try {
+      let savedToBackend = false;
+      if (apiBase) {
+        const apiRes = await fetch(`${apiBase}/api/enrollments`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            name: form.name,
+            email: form.email,
+            course: form.course || 'Not specified',
+            message: form.message || '',
+          }),
+        });
+        savedToBackend = apiRes.ok;
+      }
+
+      if (savedToBackend) {
         setSubmitted(true);
         setForm({ name: '', email: '', course: '', message: '' });
       } else {
-        window.location.href = `mailto:hakimaitabderrahim18@gmail.com?subject=New Enrollment Request from ${encodeURIComponent(form.name)}&body=${encodeURIComponent(`Course: ${form.course}\nMessage: ${form.message}`)}`;
+        const res = await fetch('https://formsubmit.co/ajax/hakimaitabderrahim18@gmail.com', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json',
+          },
+          body: JSON.stringify({
+            _subject: `New Course Enrollment Request from ${form.name}`,
+            Name: form.name,
+            Email: form.email,
+            Course: form.course || 'Not specified',
+            Message: form.message || 'No additional message',
+          }),
+        });
+
+        if (res.ok) {
+          setSubmitted(true);
+          setForm({ name: '', email: '', course: '', message: '' });
+        } else {
+          window.location.href = `mailto:hakimaitabderrahim18@gmail.com?subject=New Enrollment Request from ${encodeURIComponent(form.name)}&body=${encodeURIComponent(`Course: ${form.course}\nMessage: ${form.message}`)}`;
+        }
       }
     } catch {
       window.location.href = `mailto:hakimaitabderrahim18@gmail.com?subject=New Enrollment Request from ${encodeURIComponent(form.name)}&body=${encodeURIComponent(`Course: ${form.course}\nMessage: ${form.message}`)}`;
