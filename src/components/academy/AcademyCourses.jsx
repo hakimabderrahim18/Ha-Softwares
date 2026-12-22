@@ -1,7 +1,6 @@
 import { motion } from 'framer-motion';
 import { Clock, BarChart2, Star, Users } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
-import { academyCourses } from '../../data/index';
 import { SectionTitle, AnimatedCard } from '../shared/UI';
 
 const levelColors = {
@@ -11,8 +10,9 @@ const levelColors = {
 };
 
 export default function AcademyCourses() {
-  const { theme, t } = useApp();
+  const { theme, t, catalog, lang } = useApp();
   const cs = t.academy.courses;
+  const academyCourses = catalog.courses;
 
   return (
     <section id="courses" className="py-24 px-4 sm:px-6 lg:px-8 bg-slate-950/50">

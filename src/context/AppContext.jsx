@@ -1,5 +1,11 @@
-import { createContext, useContext, useState, useEffect } from 'react';
+import { createContext, useContext, useState, useEffect, useCallback } from 'react';
 import { translations } from '../data/translations';
+import {
+  softwareServices as defaultServices,
+  softwareProjects as defaultProjects,
+  academyCourses as defaultCourses,
+  storeProducts as defaultProducts,
+} from '../data/index';
 
 const AppContext = createContext();
 
@@ -13,6 +19,34 @@ export function AppProvider({ children }) {
   const [brand, setBrand] = useState(BRANDS.SOFTWARE);
   const [darkMode, setDarkMode] = useState(true);
   const [lang, setLang] = useState('en');
+  const [catalog, setCatalog] = useState({
+    services: defaultServices,
+    projects: defaultProjects,
+    courses: defaultCourses,
+    products: defaultProducts,
+  });
+
+  const refreshCatalog = useCallback(async () => {
+    const apiBase = import.meta.env.VITE_API_BASE_URL || '';
+    try {
+      const res = await fetch(`${apiBase}/api/catalog`);
+      if (res.ok) {
+        const data = await res.json();
+        setCatalog({
+          services: data.services?.length ? data.services : defaultServices,
+          projects: data.projects?.length ? data.projects : defaultProjects,
+          courses: data.courses?.length ? data.courses : defaultCourses,
+          products: data.products?.length ? data.products : defaultProducts,
+        });
+      }
+    } catch {
+      // Keep default fallback catalog offline
+    }
+  }, []);
+
+  useEffect(() => {
+    refreshCatalog();
+  }, [refreshCatalog]);
 
   useEffect(() => {
     if (darkMode) {
@@ -120,6 +154,8 @@ export function AppProvider({ children }) {
         toggleLang,
         isRTL,
         t,
+        catalog,
+        refreshCatalog,
       }}
     >
       {children}

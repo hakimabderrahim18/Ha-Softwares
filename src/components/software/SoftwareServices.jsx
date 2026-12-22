@@ -1,7 +1,6 @@
 import { motion } from 'framer-motion';
 import * as Icons from 'lucide-react';
 import { useApp } from '../../context/AppContext';
-import { softwareServices } from '../../data/index';
 import { SectionTitle, AnimatedCard, GlassCard } from '../shared/UI';
 
 const colorMap = {
@@ -14,8 +13,9 @@ const colorMap = {
 };
 
 export default function SoftwareServices() {
-  const { theme, t } = useApp();
+  const { theme, t, catalog, lang } = useApp();
   const s = t.software.services;
+  const softwareServices = catalog.services;
 
   return (
     <section id="services" className="py-24 px-4 sm:px-6 lg:px-8 relative">

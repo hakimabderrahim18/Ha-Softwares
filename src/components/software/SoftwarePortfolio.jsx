@@ -1,12 +1,12 @@
 import { motion } from 'framer-motion';
 import { useApp } from '../../context/AppContext';
-import { softwareProjects } from '../../data/index';
 import { SectionTitle, AnimatedCard } from '../shared/UI';
 import { ExternalLink } from 'lucide-react';
 
 export default function SoftwarePortfolio() {
-  const { theme, t } = useApp();
+  const { theme, t, catalog, lang } = useApp();
   const p = t.software.portfolio;
+  const softwareProjects = catalog.projects;
 
   return (
     <section id="portfolio" className="py-24 px-4 sm:px-6 lg:px-8 bg-slate-950/50">

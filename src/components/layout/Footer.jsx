@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import { Link } from 'react-router-dom';
 import { Code2, GraduationCap, ShoppingBag, Mail, Phone, MapPin } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
 import { InstagramIcon, FacebookIcon, WhatsAppIcon } from '../shared/SocialIcons';
@@ -100,10 +101,15 @@ export default function Footer() {
 
         <div className="border-t border-rose-950/10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-stone-500 text-sm">{f.copyright}</p>
-          <p className="text-stone-500 text-sm font-medium">
-            {f.builtBy}{' '}
-            <span className={theme.gradientText}>HA Softwares</span>
-          </p>
+          <div className="flex items-center gap-4">
+            <Link to="/admin" className="text-stone-400 hover:text-rose-800 text-xs font-semibold transition-colors">
+              Admin
+            </Link>
+            <p className="text-stone-500 text-sm font-medium">
+              {f.builtBy}{' '}
+              <span className={theme.gradientText}>HA Softwares</span>
+            </p>
+          </div>
         </div>
       </div>
     </footer>
