@@ -104,11 +104,11 @@ export default function StoreProducts({ products }) {
                         </div>
                       </div>
 
-                      <h3 className="text-white font-bold text-lg mb-2 group-hover:text-emerald-300 transition-colors">
+                      <h3 className="text-stone-900 font-extrabold text-lg mb-2 group-hover:text-rose-800 transition-colors">
                         {p.title}
                       </h3>
 
-                      <p className="text-slate-300 text-sm leading-relaxed mb-4 line-clamp-2">
+                      <p className="text-stone-600 text-sm leading-relaxed mb-4 line-clamp-2">
                         {p.description}
                       </p>
 
@@ -117,7 +117,7 @@ export default function StoreProducts({ products }) {
                         {p.tags.map((tag) => (
                           <span
                             key={tag}
-                            className="bg-white/5 border border-white/10 text-slate-400 text-xs px-2.5 py-1 rounded-lg"
+                            className="bg-rose-900/10 border border-rose-900/20 text-stone-700 font-medium text-xs px-2.5 py-1 rounded-lg"
                           >
                             {tag}
                           </span>
@@ -126,10 +126,10 @@ export default function StoreProducts({ products }) {
                     </div>
 
                     {/* Actions */}
-                    <div className="flex items-center gap-2 pt-4 border-t border-white/10">
+                    <div className="flex items-center gap-2 pt-4 border-t border-stone-200">
                       <button
                         onClick={() => openProductModal(p)}
-                        className="p-2.5 bg-white/5 hover:bg-white/10 border border-white/10 rounded-xl text-slate-300 hover:text-white transition-all cursor-pointer"
+                        className="p-2.5 bg-stone-100 hover:bg-stone-200 border border-stone-300 rounded-xl text-stone-700 hover:text-stone-950 transition-all cursor-pointer"
                         title={sp.viewDetails}
                       >
                         <Eye size={16} />
@@ -139,7 +139,7 @@ export default function StoreProducts({ products }) {
                           href={p.url}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="flex-1 flex items-center justify-center gap-1.5 py-2.5 px-3 bg-white/5 hover:bg-white/10 border border-white/10 rounded-xl text-slate-300 hover:text-white text-xs font-semibold transition-all"
+                          className="flex-1 flex items-center justify-center gap-1.5 py-2.5 px-3 bg-stone-100 hover:bg-stone-200 border border-stone-300 rounded-xl text-stone-700 hover:text-stone-950 text-xs font-semibold transition-all"
                         >
                           <ExternalLink size={14} />
                           <span>{sp.liveDemo}</span>

@@ -29,7 +29,7 @@ export default function StoreHero({ searchTerm, setSearchTerm, activeCategory, s
           initial={{ opacity: 0, y: 25 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="text-4xl sm:text-6xl font-extrabold text-white tracking-tight mb-6"
+          className="text-4xl sm:text-6xl font-extrabold text-stone-900 tracking-tight mb-6"
         >
           {st.h1} <span className={theme.gradientText}>{st.h2}</span>
         </motion.h1>
@@ -39,7 +39,7 @@ export default function StoreHero({ searchTerm, setSearchTerm, activeCategory, s
           initial={{ opacity: 0, y: 25 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="text-slate-300 text-lg sm:text-xl leading-relaxed max-w-3xl mx-auto mb-10"
+          className="text-stone-600 text-lg sm:text-xl leading-relaxed max-w-3xl mx-auto mb-10"
         >
           {st.subtitle}
         </motion.p>

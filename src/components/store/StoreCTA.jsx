@@ -29,11 +29,11 @@ export default function StoreCTA() {
               <ShoppingBag size={28} className="text-white" />
             </div>
 
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-stone-900 mb-4">
               Need a Custom Product or Tailored Feature?
             </h2>
 
-            <p className="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto mb-8 leading-relaxed">
+            <p className="text-stone-600 text-base sm:text-lg max-w-2xl mx-auto mb-8 leading-relaxed">
               We can customize any of our scripts or build a brand-new digital product tailored specifically to your business requirements.
             </p>
 
@@ -52,7 +52,7 @@ export default function StoreCTA() {
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
                 href="mailto:hakimaitabderrahim18@gmail.com"
-                className="w-full sm:w-auto px-8 py-4 bg-white/10 hover:bg-white/15 border border-white/10 text-white rounded-2xl font-bold text-sm flex items-center justify-center gap-2.5"
+                className="w-full sm:w-auto px-8 py-4 bg-stone-100 hover:bg-stone-200 border border-stone-300 text-stone-800 rounded-2xl font-bold text-sm flex items-center justify-center gap-2.5"
               >
                 <MessageSquare size={16} />
                 <span>Send Email Inquiry</span>
