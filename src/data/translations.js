@@ -41,6 +41,8 @@ export const translations = {
           { title: 'Pizza POS System', description: 'Full-featured online food ordering and restaurant management platform.', category: 'E-Commerce' },
           { title: 'Phone Spare Parts Supplier E-Commerce', description: 'Scalable e-commerce store platform built for phone spare parts and accessories B2B/B2C supplier.', category: 'E-Commerce' },
           { title: 'SuperVision Hamoud', description: 'Enterprise supervision and HAMOUD ERP monitoring system with real-time operational metrics.', category: 'Enterprise' },
+          { title: 'B.C.A. Tiaret – Training & Communication Center', description: 'Accredited training center & communication agency platform in Tiaret with courses, local news, events agenda, and FR/AR support.', category: 'Web Platform' },
+          { title: 'Frères Zeboudj – Auto Oils & Accessories Store', description: 'Bilingual (FR/AR) automotive e-commerce store for motor oils, filters, and car accessories with search and direct ordering.', category: 'E-Commerce' },
         ],
       },
       about: {

@@ -71,6 +71,24 @@ const DEFAULT_PROJECTS = [
     tags: ['JavaScript', 'Dashboard', 'Vercel', 'ERP'],
     category: 'Enterprise',
     url: 'https://super-vision-hamoud.vercel.app/'
+  },
+  {
+    id: 6,
+    title: 'B.C.A. Tiaret – Centre de Formation & Communication',
+    description: 'Centre de formation professionnelle agréé et agence de communication à Tiaret : catalogue de formations, actualités locales, agenda et espace publicitaire (FR/AR).',
+    image: '/projects/bca-tiaret.png',
+    tags: ['React', 'Bilingual FR/AR', 'Training Portal', 'Communication'],
+    category: 'Web Platform',
+    url: 'https://bca-tiare.net/'
+  },
+  {
+    id: 7,
+    title: 'Frères Zeboudj – Huiles & Accessoires Automobiles',
+    description: 'Boutique e-commerce bilingue (FR/AR) pour huiles moteur, filtres et accessoires automobiles avec recherche instantanée, promotions et commande directe.',
+    image: '/projects/accessoires-freres.png',
+    tags: ['Next.js', 'E-Commerce', 'Bilingual FR/AR', 'Auto Accessories'],
+    category: 'E-Commerce',
+    url: 'https://accessoiresfreres.com/'
   }
 ];
 
@@ -232,6 +250,10 @@ export async function seedDatabase() {
     if (await Project.countDocuments() === 0) {
       await Project.insertMany(DEFAULT_PROJECTS);
       console.log('Seeded default projects');
+    } else {
+      for (const proj of DEFAULT_PROJECTS) {
+        await Project.updateOne({ id: proj.id }, { $setOnInsert: proj }, { upsert: true });
+      }
     }
     if (await Course.countDocuments() === 0) {
       await Course.insertMany(DEFAULT_COURSES);
