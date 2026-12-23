@@ -9,7 +9,7 @@ export default function SoftwarePortfolio() {
   const softwareProjects = catalog.projects;
 
   return (
-    <section id="portfolio" className="py-24 px-4 sm:px-6 lg:px-8 bg-slate-950/50">
+    <section id="portfolio" className="py-24 px-4 sm:px-6 lg:px-8 bg-[#F4EFE6]/70">
       <div className="max-w-7xl mx-auto">
         <SectionTitle
           label={p.label}

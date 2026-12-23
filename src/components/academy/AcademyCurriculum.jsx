@@ -33,15 +33,15 @@ export default function AcademyCurriculum() {
                       </div>
                       <div className="flex-1">
                         <div className="flex items-center justify-between mb-2">
-                          <h3 className="text-white font-bold">{mTxt.title}</h3>
-                          <span className="flex items-center gap-1 text-slate-400 text-xs">
+                          <h3 className="text-stone-900 font-extrabold">{mTxt.title}</h3>
+                          <span className="flex items-center gap-1 text-stone-500 font-medium text-xs">
                             <Clock size={11} /> {mod.duration}
                           </span>
                         </div>
                         <div className="flex flex-wrap gap-2">
                           {mTxt.topics.map((topic) => (
-                            <span key={topic} className="flex items-center gap-1 text-xs text-slate-400">
-                              <CheckCircle2 size={10} className="text-green-400" /> {topic}
+                            <span key={topic} className="flex items-center gap-1 text-xs text-stone-600">
+                              <CheckCircle2 size={10} className="text-rose-700" /> {topic}
                             </span>
                           ))}
                         </div>
@@ -56,7 +56,7 @@ export default function AcademyCurriculum() {
 
           {/* Instructors */}
           <div>
-            <h3 className="text-white font-bold text-xl mb-6">{cur.instructorsTitle}</h3>
+            <h3 className="text-stone-900 font-extrabold text-xl mb-6">{cur.instructorsTitle}</h3>
             <div className="space-y-4">
               {instructors.map((inst, i) => {
                 const iTxt = cur.instructors[i] || { role: inst.role, exp: inst.exp };
@@ -66,9 +66,9 @@ export default function AcademyCurriculum() {
                     <div className="flex items-center gap-4">
                       <img src={inst.avatar} alt={inst.name} className="w-14 h-14 rounded-xl object-cover" />
                       <div>
-                        <div className="text-white font-bold text-sm">{inst.name}</div>
-                        <div className="text-slate-400 text-xs">{iTxt.role}</div>
-                        <div className={`text-xs mt-1 ${theme.gradientText}`}>{iTxt.exp}</div>
+                        <div className="text-stone-900 font-extrabold text-sm">{inst.name}</div>
+                        <div className="text-stone-600 text-xs">{iTxt.role}</div>
+                        <div className={`text-xs font-semibold mt-1 ${theme.gradientText}`}>{iTxt.exp}</div>
                       </div>
                     </div>
                   </GlassCard>
@@ -79,7 +79,7 @@ export default function AcademyCurriculum() {
 
             {/* Student projects */}
             <div className="mt-8">
-              <h3 className="text-white font-bold text-xl mb-4">{cur.projectsTitle}</h3>
+              <h3 className="text-stone-900 font-extrabold text-xl mb-4">{cur.projectsTitle}</h3>
               <div className="grid grid-cols-2 gap-3">
                 {[
                   'https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=300&q=80',

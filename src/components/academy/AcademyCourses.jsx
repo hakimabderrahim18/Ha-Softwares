@@ -15,7 +15,7 @@ export default function AcademyCourses() {
   const academyCourses = catalog.courses;
 
   return (
-    <section id="courses" className="py-24 px-4 sm:px-6 lg:px-8 bg-slate-950/50">
+    <section id="courses" className="py-24 px-4 sm:px-6 lg:px-8 bg-[#F4EFE6]/70">
       <div className="max-w-7xl mx-auto">
         <SectionTitle
           label={cs.label}
@@ -29,24 +29,24 @@ export default function AcademyCourses() {
             const txt = cs.items[i] || { title: course.title, description: course.description, level: course.level };
             return (
             <AnimatedCard key={course.id} delay={i * 0.1}>
-              <div className={`group bg-white/5 border ${theme.cardBorder} ${theme.cardHover} rounded-2xl overflow-hidden h-full flex flex-col transition-all duration-300`}>
+              <div className={`group bg-white/85 border ${theme.cardBorder} ${theme.cardHover} rounded-2xl overflow-hidden h-full flex flex-col shadow-xl shadow-stone-950/5 transition-all duration-300`}>
                 <div className="relative overflow-hidden h-44">
                   <img src={course.image} alt={txt.title} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/20 to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-stone-900/70 via-stone-900/20 to-transparent" />
                   <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between">
-                    <span className={`text-xs px-2.5 py-1 rounded-full border ${levelColors[course.levelColor]}`}>
+                    <span className={`text-xs font-bold px-2.5 py-1 rounded-full border bg-stone-900/75 backdrop-blur-sm ${levelColors[course.levelColor]}`}>
                       {txt.level}
                     </span>
-                    <div className="flex items-center gap-1 text-yellow-400 text-xs">
+                    <div className="flex items-center gap-1 text-amber-300 font-bold text-xs bg-stone-900/60 px-2 py-0.5 rounded-full">
                       <Star size={12} className="fill-current" /> {course.rating}
                     </div>
                   </div>
                 </div>
                 <div className="p-5 flex flex-col flex-1">
-                  <h3 className="text-white font-bold text-lg mb-2">{txt.title}</h3>
-                  <p className="text-slate-400 text-sm leading-relaxed flex-1 mb-4">{txt.description}</p>
+                  <h3 className="text-stone-900 font-extrabold text-lg mb-2">{txt.title}</h3>
+                  <p className="text-stone-600 text-sm leading-relaxed flex-1 mb-4">{txt.description}</p>
 
-                  <div className="flex items-center gap-4 text-slate-400 text-xs mb-4">
+                  <div className="flex items-center gap-4 text-stone-500 font-medium text-xs mb-4">
                     <div className="flex items-center gap-1"><Clock size={12} /> {course.duration}</div>
                     <div className="flex items-center gap-1"><Users size={12} /> {course.students}</div>
                   </div>

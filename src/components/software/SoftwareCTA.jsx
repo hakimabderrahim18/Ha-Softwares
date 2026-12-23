@@ -23,11 +23,11 @@ export default function SoftwareCTA() {
           <span className={`inline-block px-4 py-1.5 rounded-full text-sm font-semibold mb-6 ${theme.badge}`}>
             {c.badge}
           </span>
-          <h2 className="text-4xl sm:text-5xl font-bold text-white mb-6">
+          <h2 className="text-4xl sm:text-5xl font-extrabold text-stone-900 mb-6">
             {c.title1}{' '}
             <span className={theme.gradientText}>{c.title2}</span>
           </h2>
-          <p className="text-slate-400 text-lg mb-10 max-w-2xl mx-auto">
+          <p className="text-stone-600 text-lg mb-10 max-w-2xl mx-auto">
             {c.subtitle}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">

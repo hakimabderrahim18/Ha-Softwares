@@ -45,7 +45,7 @@ export default function StoreProducts({ products }) {
         source: 'whatsapp',
       }),
     }).catch(() => {});
-    const message = `Hello HA Group! I would like to order the product: ${product.title} (${product.priceDzd} / ${product.priceUsd}). Link: ${product.url || 'N/A'}`;
+    const message = `Hello HA Group! I would like to inquire about / order: ${product.title}. Link: ${product.url || 'N/A'}`;
     const whatsappUrl = `https://wa.me/213797060052?text=${encodeURIComponent(message)}`;
     window.open(whatsappUrl, '_blank');
   };
@@ -79,22 +79,16 @@ export default function StoreProducts({ products }) {
                     <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-80" />
 
                     {/* Badge */}
-                    <span className="absolute top-3 left-3 bg-emerald-500/90 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg backdrop-blur-md">
+                    <span className="absolute top-3 left-3 bg-rose-900/90 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg backdrop-blur-md">
                       {p.badge}
                     </span>
-
-                    {/* Price */}
-                    <div className="absolute bottom-3 right-3 bg-slate-900/90 backdrop-blur-md border border-white/10 px-3 py-1.5 rounded-xl text-right">
-                      <div className="text-white font-extrabold text-sm">{p.priceDzd}</div>
-                      <div className="text-emerald-400 text-xs font-semibold">{p.priceUsd}</div>
-                    </div>
                   </div>
 
                   {/* Body */}
                   <div className="p-6 flex-1 flex flex-col justify-between">
                     <div>
                       <div className="flex items-center justify-between gap-2 mb-2">
-                        <span className="text-xs font-semibold text-emerald-400 uppercase tracking-wider">
+                        <span className="text-xs font-bold text-rose-800 uppercase tracking-wider">
                           {p.category}
                         </span>
                         <div className="flex items-center gap-1 text-amber-400 text-xs font-bold">
@@ -175,21 +169,21 @@ export default function StoreProducts({ products }) {
         {/* Product Detail Modal */}
         <AnimatePresence>
           {selectedProduct && (
-            <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-md">
+            <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-stone-950/70 backdrop-blur-md">
               <motion.div
                 initial={{ opacity: 0, scale: 0.95, y: 20 }}
                 animate={{ opacity: 1, scale: 1, y: 0 }}
                 exit={{ opacity: 0, scale: 0.95, y: 20 }}
-                className="bg-slate-900 border border-rose-600/30 rounded-3xl p-6 sm:p-8 max-w-2xl w-full shadow-2xl relative max-h-[90vh] overflow-y-auto"
+                className="bg-[#FAF6F0] border border-rose-900/20 rounded-3xl p-6 sm:p-8 max-w-2xl w-full shadow-2xl relative max-h-[90vh] overflow-y-auto"
               >
                 <button
                   onClick={() => setSelectedProduct(null)}
-                  className="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition-all cursor-pointer"
+                  className="absolute top-4 right-4 w-9 h-9 rounded-full bg-stone-200 hover:bg-stone-300 flex items-center justify-center text-stone-800 transition-all cursor-pointer"
                 >
                   <X size={18} />
                 </button>
 
-                <div className="aspect-video rounded-2xl overflow-hidden mb-3 border border-white/10">
+                <div className="aspect-video rounded-2xl overflow-hidden mb-3 border border-stone-200">
                   <img
                     src={activeImage || selectedProduct.image}
                     alt={selectedProduct.title}
@@ -206,8 +200,8 @@ export default function StoreProducts({ products }) {
                         onClick={() => setActiveImage(img)}
                         className={`w-24 aspect-video rounded-xl overflow-hidden border-2 transition-all shrink-0 cursor-pointer ${
                           (activeImage || selectedProduct.image) === img
-                            ? 'border-rose-500 scale-105 shadow-md shadow-rose-900/30'
-                            : 'border-white/10 opacity-60 hover:opacity-100'
+                            ? 'border-rose-700 scale-105 shadow-md shadow-rose-900/20'
+                            : 'border-stone-300 opacity-60 hover:opacity-100'
                         }`}
                       >
                         <img src={img} alt={`Preview ${idx + 1}`} className="w-full h-full object-cover" />
@@ -220,35 +214,31 @@ export default function StoreProducts({ products }) {
                   <span className={`text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider ${theme.badge}`}>
                     {selectedProduct.category}
                   </span>
-                  <div className="text-right">
-                    <span className="text-2xl font-black text-white">{selectedProduct.priceDzd}</span>
-                    <span className="text-amber-400 text-sm font-bold ml-2">({selectedProduct.priceUsd})</span>
-                  </div>
                 </div>
 
-                <h2 className="text-2xl font-bold text-white mb-3">{selectedProduct.title}</h2>
-                <div className="text-slate-300 text-sm leading-relaxed mb-6 whitespace-pre-line bg-white/5 border border-white/10 p-4 rounded-2xl">
+                <h2 className="text-2xl font-extrabold text-stone-900 mb-3">{selectedProduct.title}</h2>
+                <div className="text-stone-700 text-sm leading-relaxed mb-6 whitespace-pre-line bg-white border border-stone-200 p-4 rounded-2xl">
                   {selectedProduct.fullDescription || selectedProduct.description}
                 </div>
 
                 <div className="mb-6">
-                  <h4 className="text-white text-xs font-bold uppercase tracking-wider mb-2">Included Technologies</h4>
+                  <h4 className="text-stone-900 text-xs font-bold uppercase tracking-wider mb-2">Included Technologies</h4>
                   <div className="flex flex-wrap gap-2">
                     {selectedProduct.tags.map((tag) => (
-                      <span key={tag} className="bg-rose-950/60 border border-rose-600/30 text-rose-300 text-xs px-3 py-1 rounded-xl font-medium">
+                      <span key={tag} className="bg-rose-900/10 border border-rose-900/20 text-rose-900 text-xs px-3 py-1 rounded-xl font-semibold">
                         {tag}
                       </span>
                     ))}
                   </div>
                 </div>
 
-                <div className="flex items-center gap-3 pt-4 border-t border-white/10">
+                <div className="flex items-center gap-3 pt-4 border-t border-stone-200">
                   {selectedProduct.url && (
                     <a
                       href={selectedProduct.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex-1 flex items-center justify-center gap-2 py-3 bg-white/10 hover:bg-white/20 border border-white/10 rounded-xl text-white text-sm font-semibold transition-all"
+                      className="flex-1 flex items-center justify-center gap-2 py-3 bg-stone-200 hover:bg-stone-300 border border-stone-300 rounded-xl text-stone-900 text-sm font-bold transition-all"
                     >
                       <ExternalLink size={16} />
                       <span>{sp.liveDemo}</span>

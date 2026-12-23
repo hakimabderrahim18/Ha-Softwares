@@ -98,17 +98,17 @@ export default function AcademyEnroll() {
             transition={{ duration: 0.6 }}
           >
             <GlassCard theme={theme} className="p-8">
-              <h3 className="text-white font-bold text-xl mb-6">{en.formTitle}</h3>
+              <h3 className="text-stone-900 font-extrabold text-xl mb-6">{en.formTitle}</h3>
               {submitted ? (
-                <div className="p-6 bg-emerald-500/10 border border-emerald-500/30 rounded-2xl text-center">
-                  <CheckCircle2 size={40} className="text-emerald-400 mx-auto mb-3" />
-                  <h4 className="text-white font-bold text-lg mb-1">Enrollment Submitted!</h4>
-                  <p className="text-slate-300 text-sm">
+                <div className="p-6 bg-rose-900/10 border border-rose-900/30 rounded-2xl text-center">
+                  <CheckCircle2 size={40} className="text-rose-800 mx-auto mb-3" />
+                  <h4 className="text-stone-900 font-extrabold text-lg mb-1">Enrollment Submitted!</h4>
+                  <p className="text-stone-700 text-sm">
                     Thank you! Your enrollment application has been forwarded to <strong>hakimaitabderrahim18@gmail.com</strong>.
                   </p>
                   <button
                     onClick={() => setSubmitted(false)}
-                    className="mt-4 text-xs font-semibold text-emerald-400 hover:text-emerald-300 underline cursor-pointer"
+                    className="mt-4 text-xs font-bold text-rose-800 hover:text-rose-950 underline cursor-pointer"
                   >
                     Submit another enrollment
                   </button>
@@ -116,39 +116,39 @@ export default function AcademyEnroll() {
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-4">
                   <div>
-                    <label className="text-slate-400 text-sm mb-1.5 block">{en.nameLabel}</label>
+                    <label className="text-stone-700 font-semibold text-sm mb-1.5 block">{en.nameLabel}</label>
                     <input
                       type="text" name="name" required value={form.name} onChange={handleChange}
                       placeholder={en.namePlaceholder}
-                      className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-violet-500/50 focus:bg-white/10 transition-all"
+                      className="w-full bg-white border border-stone-300 rounded-xl px-4 py-3 text-stone-900 placeholder-stone-400 focus:outline-none focus:border-rose-700 focus:ring-1 focus:ring-rose-700 shadow-sm transition-all"
                     />
                   </div>
                   <div>
-                    <label className="text-slate-400 text-sm mb-1.5 block">{en.emailLabel}</label>
+                    <label className="text-stone-700 font-semibold text-sm mb-1.5 block">{en.emailLabel}</label>
                     <input
                       type="email" name="email" required value={form.email} onChange={handleChange}
                       placeholder={en.emailPlaceholder}
-                      className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-violet-500/50 focus:bg-white/10 transition-all"
+                      className="w-full bg-white border border-stone-300 rounded-xl px-4 py-3 text-stone-900 placeholder-stone-400 focus:outline-none focus:border-rose-700 focus:ring-1 focus:ring-rose-700 shadow-sm transition-all"
                     />
                   </div>
                   <div>
-                    <label className="text-slate-400 text-sm mb-1.5 block">{en.courseLabel}</label>
+                    <label className="text-stone-700 font-semibold text-sm mb-1.5 block">{en.courseLabel}</label>
                     <select
                       name="course" value={form.course} onChange={handleChange}
-                      className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-violet-500/50 transition-all cursor-pointer"
+                      className="w-full bg-white border border-stone-300 rounded-xl px-4 py-3 text-stone-900 focus:outline-none focus:border-rose-700 shadow-sm transition-all cursor-pointer"
                     >
-                      <option value="" className="bg-slate-800">{en.courseDefault}</option>
+                      <option value="">{en.courseDefault}</option>
                       {academyCourses.map((c) => (
-                        <option key={c.id} value={c.title} className="bg-slate-800">{c.title}</option>
+                        <option key={c.id} value={c.title}>{c.title}</option>
                       ))}
                     </select>
                   </div>
                   <div>
-                    <label className="text-slate-400 text-sm mb-1.5 block">{en.msgLabel}</label>
+                    <label className="text-stone-700 font-semibold text-sm mb-1.5 block">{en.msgLabel}</label>
                     <textarea
                       name="message" value={form.message} onChange={handleChange}
                       rows={4} placeholder={en.msgPlaceholder}
-                      className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-violet-500/50 focus:bg-white/10 transition-all resize-none"
+                      className="w-full bg-white border border-stone-300 rounded-xl px-4 py-3 text-stone-900 placeholder-stone-400 focus:outline-none focus:border-rose-700 focus:ring-1 focus:ring-rose-700 shadow-sm transition-all resize-none"
                     />
                   </div>
                   <CTAButton primary theme={theme} className="w-full justify-center cursor-pointer" disabled={submitting}>
@@ -179,14 +179,14 @@ export default function AcademyEnroll() {
                 key={card?.title || i}
                 href={href}
                 whileHover={{ scale: 1.02, x: 4 }}
-                className={`flex items-start gap-4 p-5 bg-white/5 border ${theme.cardBorder} rounded-2xl transition-all block`}
+                className={`flex items-start gap-4 p-5 bg-white/80 border ${theme.cardBorder} rounded-2xl shadow-md shadow-stone-950/5 transition-all block`}
               >
-                <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${theme.gradientFrom} ${theme.gradientTo} flex items-center justify-center shrink-0`}>
+                <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${theme.gradientFrom} ${theme.gradientTo} flex items-center justify-center shrink-0 shadow-md shadow-rose-950/20`}>
                   <Icon size={20} className="text-white" />
                 </div>
                 <div>
-                  <div className="text-white font-semibold text-sm mb-1">{card?.title}</div>
-                  <div className="text-slate-400 text-sm">{card?.desc}</div>
+                  <div className="text-stone-900 font-extrabold text-sm mb-1">{card?.title}</div>
+                  <div className="text-stone-600 text-sm">{card?.desc}</div>
                 </div>
               </motion.a>
               );
@@ -194,7 +194,7 @@ export default function AcademyEnroll() {
 
             {/* Social Media Links for Academy */}
             <div className="pt-2">
-              <div className="text-slate-400 text-xs font-medium mb-3 uppercase tracking-wider">Connect With Us</div>
+              <div className="text-stone-600 text-xs font-bold mb-3 uppercase tracking-wider">Connect With Us</div>
               <div className="grid grid-cols-3 gap-3">
                 {socialLinks.map(({ name, icon: SocialIcon, href, color }) => (
                   <motion.a
@@ -204,7 +204,7 @@ export default function AcademyEnroll() {
                     rel="noopener noreferrer"
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
-                    className={`flex items-center justify-center gap-2 p-3 bg-white/5 border border-white/10 rounded-xl text-white text-xs font-semibold transition-all ${color}`}
+                    className={`flex items-center justify-center gap-2 p-3 bg-white border border-stone-300 rounded-xl text-stone-800 text-xs font-bold shadow-sm transition-all ${color}`}
                   >
                     <SocialIcon size={16} />
                     <span>{name}</span>

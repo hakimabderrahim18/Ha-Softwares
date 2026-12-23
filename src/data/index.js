@@ -44,7 +44,7 @@ export const softwareServices = [
     id: 4,
     icon: 'UtensilsCrossed',
     title: 'Restaurant Menu Design',
-    description: 'Professional restaurant menu boards, digital POS displays, and printable price lists tailored for Pizzerias & Fast Food (Price: 2,500 DZD).',
+    description: 'Professional restaurant menu boards, digital POS displays, and printable price lists tailored for Pizzerias & Fast Food.',
     technologies: ['Photoshop', 'Illustrator', 'POS Display', 'Print Ready'],
     color: 'teal',
   },
@@ -54,7 +54,7 @@ export const softwareProjects = [
   {
     id: 1,
     title: 'Yata Distribution Landing Page',
-    description: 'Modern corporate distribution landing page platform (Starting from 25,000 DZD).',
+    description: 'Modern corporate distribution landing page platform.',
     image: '/projects/yata.png',
     tags: ['React', 'Landing Page', 'Vercel'],
     category: 'Landing Page',
@@ -348,9 +348,7 @@ Boost your food sales with a modern, high-converting digital & printed menu boar
 • Organized food categories (Pizzas, Sandwiches, Tacos, Drinks, Desserts)
 • Clean pricing & ingredients breakdown per item
 • Print-ready PDF & source vector files included
-• Fast delivery & unlimited revisions
-
-💰 Price: 2,500 DZD`,
+• Fast delivery & unlimited revisions`,
     image: '/projects/menu-design.jpg',
     tags: ['Menu Design', 'Pizzeria', 'POS Display', 'Print Ready', 'HD Graphics'],
     url: null,

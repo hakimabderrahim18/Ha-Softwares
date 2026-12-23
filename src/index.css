@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap');
 @import "tailwindcss";
 
 @layer base {
@@ -16,7 +15,7 @@
   }
 
   body {
-    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: 'Inter', 'Tajawal', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     background-color: #FAF6F0;
@@ -26,8 +25,13 @@
     width: 100%;
   }
 
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Plus Jakarta Sans', 'Tajawal', 'Inter', sans-serif;
+  }
+
   #root {
     background-color: #FAF6F0;
+    color: #1c1917;
     overflow-x: hidden;
     max-width: 100vw;
     width: 100%;
@@ -44,18 +48,6 @@
   animation: blob 7s infinite;
 }
 
-/* Light mode: invert the dark design */
-html:not(.dark) body {
-  filter: invert(1) hue-rotate(180deg);
-}
-
-/* Re-invert images and videos so they look normal */
-html:not(.dark) img,
-html:not(.dark) video,
-html:not(.dark) canvas {
-  filter: invert(1) hue-rotate(180deg);
-}
-
 .animation-delay-2000 {
   animation-delay: 2s;
 }
@@ -69,14 +61,14 @@ html:not(.dark) canvas {
 }
 
 ::-webkit-scrollbar-track {
-  background: transparent;
+  background: #F2ECE4;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #334155;
+  background: #a8a29e;
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #475569;
+  background: #881337;
 }

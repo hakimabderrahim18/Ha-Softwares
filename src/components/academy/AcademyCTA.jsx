@@ -23,11 +23,11 @@ export default function AcademyCTA() {
           <div className={`w-16 h-16 rounded-2xl bg-gradient-to-br ${theme.gradientFrom} ${theme.gradientTo} flex items-center justify-center mx-auto mb-6`}>
             <GraduationCap size={28} className="text-white" />
           </div>
-          <h2 className="text-4xl sm:text-5xl font-bold text-white mb-6">
+          <h2 className="text-4xl sm:text-5xl font-extrabold text-stone-900 mb-6">
             {c.title1}{' '}
             <span className={theme.gradientText}>{c.title2}</span>
           </h2>
-          <p className="text-slate-400 text-lg mb-10 max-w-2xl mx-auto">{c.subtitle}</p>
+          <p className="text-stone-600 text-lg mb-10 max-w-2xl mx-auto">{c.subtitle}</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <CTAButton primary theme={theme} onClick={() => document.querySelector('#enroll')?.scrollIntoView({ behavior: 'smooth' })}>
               <span className="flex items-center gap-2">{c.btn1} <ArrowRight size={16} /></span>

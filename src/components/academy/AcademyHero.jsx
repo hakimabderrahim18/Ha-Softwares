@@ -19,7 +19,7 @@ export default function AcademyHero() {
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-violet-500/10 border border-violet-500/30 text-violet-400 text-sm font-medium mb-8"
+          className={`inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium mb-8 ${theme.badge}`}
         >
           <Sparkles size={14} />
           {h.badge}
@@ -29,10 +29,10 @@ export default function AcademyHero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.2 }}
-          className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white leading-tight mb-6"
+          className="text-5xl sm:text-6xl lg:text-7xl font-extrabold text-stone-900 leading-tight mb-6 tracking-tight"
         >
           {h.h1}{' '}
-          <span className="bg-gradient-to-r from-violet-400 via-fuchsia-400 to-pink-500 bg-clip-text text-transparent">
+          <span className={theme.gradientText}>
             {h.h2}
           </span>
         </motion.h1>
@@ -41,7 +41,7 @@ export default function AcademyHero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.35 }}
-          className="text-xl text-slate-400 max-w-2xl mx-auto mb-10 leading-relaxed"
+          className="text-xl text-stone-600 max-w-2xl mx-auto mb-10 leading-relaxed"
         >
           {h.subtitle}
         </motion.p>

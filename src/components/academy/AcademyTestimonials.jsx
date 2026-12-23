@@ -26,19 +26,19 @@ export default function AcademyTestimonials() {
 
         <AnimatedCard key={current}>
           <GlassCard theme={theme} className="p-8 md:p-12 text-center">
-            <Quote size={36} className="text-violet-500/40 mx-auto mb-6" />
-            <p className="text-slate-300 text-lg leading-relaxed mb-8 italic">
+            <Quote size={36} className="text-rose-800/30 mx-auto mb-6" />
+            <p className="text-stone-700 font-medium text-lg leading-relaxed mb-8 italic">
               "{items[current]?.text || academyTestimonials[current].text}"
             </p>
             <div className="flex flex-col items-center gap-3">
               <img
                 src={academyTestimonials[current].avatar}
                 alt={academyTestimonials[current].name}
-                className="w-14 h-14 rounded-full object-cover border-2 border-violet-500/50"
+                className="w-14 h-14 rounded-full object-cover border-2 border-rose-700/50"
               />
               <div>
-                <div className="text-white font-bold">{academyTestimonials[current].name}</div>
-                <div className="text-slate-400 text-sm">{items[current]?.role || academyTestimonials[current].role}</div>
+                <div className="text-stone-900 font-extrabold">{academyTestimonials[current].name}</div>
+                <div className="text-stone-600 text-sm">{items[current]?.role || academyTestimonials[current].role}</div>
               </div>
               <StarsRating rating={academyTestimonials[current].rating} />
             </div>
@@ -47,17 +47,17 @@ export default function AcademyTestimonials() {
 
         <div className="flex items-center justify-center gap-4 mt-8">
           <motion.button whileHover={{ scale: 1.1 }} whileTap={{ scale: 0.9 }} onClick={prev}
-            className="w-10 h-10 rounded-full bg-white/10 border border-white/20 flex items-center justify-center text-white hover:bg-white/20 transition-all cursor-pointer">
+            className="w-10 h-10 rounded-full bg-white border border-stone-300 flex items-center justify-center text-stone-700 hover:bg-stone-100 shadow-sm transition-all cursor-pointer">
             <ChevronLeft size={18} />
           </motion.button>
           <div className="flex gap-2">
             {academyTestimonials.map((_, i) => (
               <button key={i} onClick={() => setCurrent(i)}
-                className={`w-2 h-2 rounded-full transition-all cursor-pointer ${i === current ? 'bg-violet-400 w-6' : 'bg-white/20'}`} />
+                className={`w-2 h-2 rounded-full transition-all cursor-pointer ${i === current ? 'bg-rose-800 w-6' : 'bg-stone-300'}`} />
             ))}
           </div>
           <motion.button whileHover={{ scale: 1.1 }} whileTap={{ scale: 0.9 }} onClick={next}
-            className="w-10 h-10 rounded-full bg-white/10 border border-white/20 flex items-center justify-center text-white hover:bg-white/20 transition-all cursor-pointer">
+            className="w-10 h-10 rounded-full bg-white border border-stone-300 flex items-center justify-center text-stone-700 hover:bg-stone-100 shadow-sm transition-all cursor-pointer">
             <ChevronRight size={18} />
           </motion.button>
         </div>

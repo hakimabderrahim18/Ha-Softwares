@@ -28,7 +28,7 @@ export const translations = {
           { title: 'Web Development', description: 'Modern, fast, and scalable web applications built with cutting-edge technologies.' },
           { title: 'Mobile Development', description: 'Cross-platform mobile apps delivering native-like performance on iOS and Android.' },
           { title: 'Custom Software', description: 'Tailor-made software solutions engineered to solve your unique business challenges.' },
-          { title: 'Restaurant Menu Design', description: 'High-resolution menu boards, digital POS displays, and price lists for Pizzerias & Restaurants (Price: 2,500 DZD).' },
+          { title: 'Restaurant Menu Design', description: 'High-resolution menu boards, digital POS displays, and price lists for Pizzerias & Restaurants.' },
         ],
       },
       portfolio: {
@@ -37,7 +37,7 @@ export const translations = {
         subtitle: 'A showcase of our best work — imported directly from our GitHub repositories.',
         viewProject: 'View Project',
         items: [
-          { title: 'Yata Landing Page', description: 'Modern corporate & distribution landing page platform (Starting from 25,000 DZD).', category: 'Landing Page' },
+          { title: 'Yata Landing Page', description: 'Modern corporate & distribution landing page platform.', category: 'Landing Page' },
           { title: 'Pizza POS System', description: 'Full-featured online food ordering and restaurant management platform.', category: 'E-Commerce' },
           { title: 'Phone Spare Parts Supplier E-Commerce', description: 'Scalable e-commerce store platform built for phone spare parts and accessories B2B/B2C supplier.', category: 'E-Commerce' },
           { title: 'SuperVision Hamoud', description: 'Enterprise supervision and HAMOUD ERP monitoring system with real-time operational metrics.', category: 'Enterprise' },
